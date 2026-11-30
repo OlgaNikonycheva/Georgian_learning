@@ -1,6 +1,6 @@
 # Teacher material by topic
 
-Union of filed lessons 1–19. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
+Union of filed lessons 1–20. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
 
 Lesson files: [index](index.md). Combined dump: [all lessons](all-lessons.md). Keyword index: [grammar map](grammar-map.md).
 
@@ -24,6 +24,7 @@ Lesson files: [index](index.md). Combined dump: [all lessons](all-lessons.md). K
 - [Colours](#colours)
 - [Adjectives / adverbs](#adjectives--adverbs)
 - [Quantity](#quantity)
+- [Numbers / ordinals](#numbers--ordinals)
 - [Pronouns / possessives](#pronouns--possessives)
 - [Prepositions / postpositions](#prepositions--postpositions)
 - [Verbs: be / have / want / need / can](#verbs-be--have--want--need--can)
@@ -565,7 +566,36 @@ Teacher rule ([Lesson 11](lesson-11.md)): if a preposition stands before the adj
 | საკმარისი | Достаточно /хватит | [15](lesson-15.md) |
 | მე მეყოფა | Мне хватит | [15](lesson-15.md) |
 
-Dialogue numbers stay as taught chunks, not a number system: **ორი**, **ნახევარი კილო** ([Lesson 4](lesson-04.md)).
+Dialogue numbers stay as taught chunks, not a number system: **ორი**, **ნახევარი კილო** ([Lesson 4](lesson-04.md)). Ordinals and thousands are under [numbers / ordinals](#numbers--ordinals) ([Lesson 20](lesson-20.md)).
+
+---
+
+## Numbers / ordinals
+
+From [Lesson 20](lesson-20.md). Quantity words stay under [quantity](#quantity). Surface ordinals only as the teacher wrote them; 2nd–19th is a range, not a full list. Pattern for 20 / 40 / 60 / 80 / 100 noted; those spellings were not given.
+
+### Ordinals (порядковые номера)
+
+**პირველი** is special (not the **მე-** pattern). From 2nd through 19th, and for the round numbers 20, 40, 60, 80, 100: **მე** + number minus ending + **ე**.
+
+| Georgian | Teacher gloss |
+| --- | --- |
+| პირველი | Первый |
+| მეორე … მეცხრამეტე | Второй … 19й |
+| ორმოცდამეორე | 22 - ой |
+| ოცდამეათე | 30 |
+
+The pattern also applies to 20, 40, 60, 80, 100. Teacher did not write those surface forms; none invented here (no **მეოცე**, **მეორმოცე**, 21st, 23rd, etc.).
+
+### Thousands (cardinals)
+
+Spaces as the teacher wrote them (**ათას ორას …** and **ორ ათას  ოთხას …**).
+
+| Georgian | Teacher gloss |
+| --- | --- |
+| ათასი | 1000 |
+| ათას ორას ოცდათერთმეტი | 1231 |
+| ორ ათას  ოთხას ორმოცდათექვსმეტი | 2456 |
 
 ---
 
@@ -889,3 +919,5 @@ Teacher forms kept as filed. These look off against usual Georgian; do not rewri
 - **ქაცვი** (L19) glossed sea buckthorn — usual dictionary word is **კოწახური**.
 - **კონდიციონერი** (L19) glossed conditioner — usual **კონდიციონერი** is also (often) air conditioner.
 - **ღრუბელი** (L19) glossed sponge (also cloud/cloud) — usual **ღრუბელი** is cloud; the same word is used for a sponge.
+- **ორმოცდამეორე** (L20) glossed 22nd — usual 22nd is **ოცდამეორე**; **ორმოცდამეორე** is the usual 42nd.
+- **ორ ათას** (L20, 2456) — usual two thousand is **ორი ათასი**.

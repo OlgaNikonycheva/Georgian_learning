@@ -1,6 +1,6 @@
 # Grammar and vocab map
 
-Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–19](all-lessons.md).
+Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–20](all-lessons.md).
 
 | Topic | Keywords | Where |
 | --- | --- | --- |
@@ -26,6 +26,7 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Weather with -თან | ძმასთან არის ცივა, დედასთან არის თბილა | [by topic](by-topic.md#weather--temperature) · [13](lesson-13.md) |
 | Colours | ფერი, ცისფერი, ვარდისფერი | [by topic](by-topic.md#colours) · [3](lesson-03.md) |
 | Adjectives / adverbs | კარგი კარგად, დიდ სახლში, გრძელი, მზად | [by topic](by-topic.md#adjectives--adverbs) · [3](lesson-03.md) · [11](lesson-11.md) · [16](lesson-16.md) |
+| Numbers / ordinals | პირველი, მეორე … მეცხრამეტე, ორმოცდამეორე, ოცდამეათე, ათასი | [by topic](by-topic.md#numbers--ordinals) · [20](lesson-20.md) |
 | Pronouns | მე შენ ის ჩვენ თქვენ ისინი | [by topic](by-topic.md#pronouns--possessives) · [1](lesson-01.md) |
 | Possessives / whose | ჩემი შენი მისი ვისი | [by topic](by-topic.md#pronouns--possessives) · [3](lesson-03.md) · [13](lesson-13.md) · [15](lesson-15.md) |
 | Prepositions / postpositions | -ში -ზე -მდე -თვის -თან -სთან შიგნით გარეთ, ამ, იმ, -იდან, -დან, -ამდე | [by topic](by-topic.md#prepositions--postpositions) |
@@ -77,6 +78,8 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Motion completed: enter transport / up | ავედი, ახვედი, ავიდა, ავედით, ახვედით, ავიდნენ | [19](lesson-19.md) |
 | Sea buckthorn | ქაცვი | [19](lesson-19.md) · [by topic](by-topic.md#food--fruit--vegetables) |
 | Enough | საკმარისი, მეყოფა | [15](lesson-15.md) · [by topic](by-topic.md#quantity) |
+| Ordinals | პირველი, მე + number minus ending + ე, მეორე … მეცხრამეტე, ორმოცდამეორე, ოცდამეათე | [20](lesson-20.md) · [by topic](by-topic.md#numbers--ordinals) |
+| Thousands | ათასი, ათას ორას ოცდათერთმეტი, ორ ათას  ოთხას ორმოცდათექვსმეტი | [20](lesson-20.md) · [by topic](by-topic.md#numbers--ordinals) |
 | Dairy | რძე, ხაჭო, არაჟანი, იოგურტი, ყველი, კეფირი, კარაქი, ნაყინი, ნაღები | [15](lesson-15.md) · [by topic](by-topic.md#food--fruit--vegetables) |
 | Fridge | მაცივარი | [13](lesson-13.md) |
 | Farewell | შეხვედრამდე | [14](lesson-14.md) |
