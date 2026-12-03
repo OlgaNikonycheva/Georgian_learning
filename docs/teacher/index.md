@@ -2,11 +2,11 @@
 
 Source of truth: only material Olga sends from class. One file per lesson. Do not mix in extras.
 
-Combined dump: [all lessons 1–20](all-lessons.md). Topic regroup: [by topic](by-topic.md). Keyword index: [grammar map](grammar-map.md).
+Combined dump: [all lessons 1–21](all-lessons.md). Topic regroup: [by topic](by-topic.md). Keyword index: [grammar map](grammar-map.md).
 
 Olga’s path (when sent): [learning path](../learning-path.md).
 
-Lesson 16 replies/ID/calendar/time filed 2026-11-16; topic lists merged in [by-topic](by-topic.md). Lesson 17 motion verbs (go / walk) filed 2026-11-16. Lesson 18 enter/exit room and transport, from/until filed 2026-11-22. Lesson 19 motion past (imperfect and completed) and bathroom / laundry / kitchen vocab filed 2026-11-23. Lesson 20 ordinals and thousands filed 2026-11-30.
+Lesson 16 replies/ID/calendar/time filed 2026-11-16; topic lists merged in [by-topic](by-topic.md). Lesson 17 motion verbs (go / walk) filed 2026-11-16. Lesson 18 enter/exit room and transport, from/until filed 2026-11-22. Lesson 19 motion past (imperfect and completed) and bathroom / laundry / kitchen vocab filed 2026-11-23. Lesson 20 ordinals and thousands filed 2026-11-30. Lesson 21 come and leave filed 2026-12-03.
 
 - [Lesson 1](lesson-01.md) — family, home/school objects, pronouns, plural **-ები**, **-ში** / **-ზე**, present «to be» (only **არის** in examples)
 - [Lesson 2](lesson-02.md) — places, days and dates (**-ს**, **-მდე**), სამსახური / მუშაობა, past «to be» **ვიყავი**
@@ -28,3 +28,4 @@ Lesson 16 replies/ID/calendar/time filed 2026-11-16; topic lists merged in [by-t
 - [Lesson 18](lesson-18.md) — exit room **გავდივარ** (imperative **გადი**); enter room **შევდივარ** (**შედი**); exit transport / go down **ჩავდივარ** (**ჩადი**); enter transport / go up **ავდივარ** (**ადი**); **-იდან** / **-დან**; **-ამდე** / **-მდე**; **მეტრო**; past in [19](lesson-19.md)
 - [Lesson 19](lesson-19.md) — imperfect / ongoing past **მივდიოდი** / **დავდიოდი** / enter-exit; completed **გავედი** / **შევედი** / **ჩავედი** / **ავედი**; bathroom, laundry, kitchen; **ქაცვი**
 - [Lesson 20](lesson-20.md) — ordinals **პირველი**, **მე** + number minus ending + **ე** (2nd–19th and round 20 / 40 / 60 / 80 / 100); **მეორე … მეცხრამეტე**; 22nd **ორმოცდამეორე**; 30th **ოცდამეათე**; thousands **ათასი**, **ათას ორას ოცდათერთმეტი**, **ორ ათას  ოთხას ორმოცდათექვსმეტი**
+- [Lesson 21](lesson-21.md) — come present **მოვდივარ** (3sg **მოდის** only; 3pl **მიდიან**); imperfect **მოვდიოდი** (2sg **მიდიოდი**); completed **მოვედი**; future leave **წავალ**; future come **მოვალ**; **ბინა**; **სიარული**; **წასვლა**

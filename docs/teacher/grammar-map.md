@@ -1,6 +1,6 @@
 # Grammar and vocab map
 
-Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–20](all-lessons.md).
+Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–21](all-lessons.md).
 
 | Topic | Keywords | Where |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Laundry | რეცხვა, სარეცხი მანქანა, რეცხვის ბალზამი | [by topic](by-topic.md#laundry) · [19](lesson-19.md) |
 | Places / work | კაფე კინო თეატრი ბაზარი სამსახური, ცენტრი, სავაჭრო ცენტრი | [by topic](by-topic.md#places--work) · [2](lesson-02.md) · [17](lesson-17.md) |
 | Transport | მანქანა ავტობუსი მარშრუტკა ველოსიპედი, მეტრო | [by topic](by-topic.md#transport) · [1](lesson-01.md) · [2](lesson-02.md) · [8](lesson-08.md) · [18](lesson-18.md) |
-| Home / objects | მაგიდა სკამი კარადა მაცივარი | [by topic](by-topic.md#home--objects) · [1](lesson-01.md) · [10](lesson-10.md) · [13](lesson-13.md) |
+| Home / objects | მაგიდა სკამი კარადა მაცივარი, ბინა | [by topic](by-topic.md#home--objects) · [1](lesson-01.md) · [10](lesson-10.md) · [13](lesson-13.md) · [21](lesson-21.md) |
 | Time of day | დილა საღამო შუა დღე ღამე, როდის, დრო, მალე, ხანი, ახლოს, შორს | [by topic](by-topic.md#time-of-day) · [8](lesson-08.md) · [16](lesson-16.md) |
 | Days of the week | ორშაბათს, -მდე, დღეს ხვალ, ყოველ დღე | [by topic](by-topic.md#days-of-the-week--calendar) · [2](lesson-02.md) · [17](lesson-17.md) |
 | Seasons / months | წელიწადი, წელი, თვე, ზამთარი, იანვარი, დეკემბერი | [by topic](by-topic.md#days-of-the-week--calendar) · [16](lesson-16.md) |
@@ -76,6 +76,14 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Motion completed: exit transport / down | ჩავედი, ჩახვედი, ჩავიდა, ჩავედით, ჩახვედით, ჩავიდნენ | [19](lesson-19.md) |
 | Motion imperfect: enter transport / up | ავდიოდი, ადიოდი, ადიოდა, ავდიოდით, ავდიოდით, ადიოდნენ | [19](lesson-19.md) |
 | Motion completed: enter transport / up | ავედი, ახვედი, ავიდა, ავედით, ახვედით, ავიდნენ | [19](lesson-19.md) |
+| Come present | მოვდივარ, მოდიხარ, მოდის, მოვდივართ, მოდიხართ, მიდიან | [21](lesson-21.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
+| Come imperfect | მოვდიოდი, მიდიოდი, მოდიოდა, მოვდიოდით, მოდიოდით, მოდიოდნენ | [21](lesson-21.md) |
+| Come completed | მოვედი, მოხვედი, მოვიდა, მოვედით, მოხვედით, მოვიდნენ | [21](lesson-21.md) |
+| Leave future | წავალ, წახვალ, წავა, წავალთ, წახვალთ, წავლენ | [21](lesson-21.md) |
+| Come future | მოვალ, მოხვალ, მოვა, მოვალთ, მოხვალთ, მოვლენ | [21](lesson-21.md) |
+| Walk / ride (noun) | სიარული | [21](lesson-21.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
+| Set off (noun) | წასვლა | [21](lesson-21.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
+| Apartment | ბინა | [21](lesson-21.md) · [by topic](by-topic.md#home--objects) |
 | Sea buckthorn | ქაცვი | [19](lesson-19.md) · [by topic](by-topic.md#food--fruit--vegetables) |
 | Enough | საკმარისი, მეყოფა | [15](lesson-15.md) · [by topic](by-topic.md#quantity) |
 | Ordinals | პირველი, მე + number minus ending + ე, მეორე … მეცხრამეტე, ორმოცდამეორე, ოცდამეათე | [20](lesson-20.md) · [by topic](by-topic.md#numbers--ordinals) |

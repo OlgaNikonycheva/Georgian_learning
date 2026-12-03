@@ -1,6 +1,6 @@
 # Teacher material by topic
 
-Union of filed lessons 1–20. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
+Union of filed lessons 1–21. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
 
 Lesson files: [index](index.md). Combined dump: [all lessons](all-lessons.md). Keyword index: [grammar map](grammar-map.md).
 
@@ -316,6 +316,7 @@ From [Lesson 14](lesson-14.md). Fridge **მაცივარი** is under [ho
 | დივანი | Диван | [2](lesson-02.md) |
 | კარადა | Шкаф | [10](lesson-10.md) |
 | მაცივარი | Холодильник | [13](lesson-13.md) |
+| ბინა | Квартира | [21](lesson-21.md) |
 
 ---
 
@@ -763,7 +764,7 @@ Phrase with this verb: **სად შემიძლია მოვსინ�
 
 ## Verbs: motion (go / walk / enter / exit)
 
-From [Lesson 17](lesson-17.md), [Lesson 18](lesson-18.md), and [Lesson 19](lesson-19.md). Paradigms only as the teacher sent them. Separate from [be / have / want / need / can](#verbs-be--have--want--need--can). Teacher omitted some pronouns; restored as usual. L18 present; L19 past.
+From [Lesson 17](lesson-17.md), [Lesson 18](lesson-18.md), [Lesson 19](lesson-19.md), and [Lesson 21](lesson-21.md). Paradigms only as the teacher sent them. Separate from [be / have / want / need / can](#verbs-be--have--want--need--can). Earlier lessons omitted some pronouns; those were restored as usual. L18 present; L19 past. L21 3sg present stays **მოდის** (teacher wrote no **ის**).
 
 ### Go **მიდის** ([Lesson 17](lesson-17.md))
 
@@ -845,6 +846,34 @@ Imperfect / ongoing past and completed past as the teacher sent them. Go and wal
 
 მე ავედი · შენ ახვედი · ის ავიდა · ჩვენ ავედით · თქვენ ახვედით · ისინი ავიდნენ
 
+### Come / leave ([Lesson 21](lesson-21.md))
+
+Nouns: **სიარული** — Ходить/ездить. **წასვლა** — Пойти/поехать. Apartment **ბინა** stays under [home / objects](#home--objects).
+
+#### Come — present (Я прихожу/приезжаю)
+
+მე მოვდივარ · შენ მოდიხარ · მოდის · ჩვენ მოვდივართ · თქვენ მოდიხართ · ისინი მიდიან
+
+3sg is **მოდის** only (no **ის**). Teacher 3pl **ისინი მიდიან** kept; usual they-come present is **მოდიან**.
+
+#### Come — imperfect (Я приходил/приезжал)
+
+მე მოვდიოდი · შენ მიდიოდი · ის მოდიოდა · ჩვენ მოვდიოდით · თქვენ მოდიოდით · ისინი მოდიოდნენ
+
+Teacher 2sg **შენ მიდიოდი** kept; usual you-were-coming is **მოდიოდი**.
+
+#### Come — completed (Я пришел/приехал)
+
+მე მოვედი · შენ მოხვედი · ის მოვიდა · ჩვენ მოვედით · თქვენ მოხვედით · ისინი მოვიდნენ
+
+#### Leave — future (Я пойду/поеду (уйду/уеду))
+
+მე წავალ · შენ წახვალ · ის წავა · ჩვენ წავალთ · თქვენ წახვალთ · ისინი წავლენ
+
+#### Come — future (Я приду/приеду)
+
+მე მოვალ · შენ მოხვალ · ის მოვა · ჩვენ მოვალთ · თქვენ მოხვალთ · ისინი მოვლენ
+
 ---
 
 ## Market / payment
@@ -921,3 +950,5 @@ Teacher forms kept as filed. These look off against usual Georgian; do not rewri
 - **ღრუბელი** (L19) glossed sponge (also cloud/cloud) — usual **ღრუბელი** is cloud; the same word is used for a sponge.
 - **ორმოცდამეორე** (L20) glossed 22nd — usual 22nd is **ოცდამეორე**; **ორმოცდამეორე** is the usual 42nd.
 - **ორ ათას** (L20, 2456) — usual two thousand is **ორი ათასი**.
+- **ისინი მიდიან** (L21, present come) — usual they-come present is **მოდიან**.
+- **შენ მიდიოდი** (L21, imperfect come) — usual you-were-coming is **მოდიოდი**.
