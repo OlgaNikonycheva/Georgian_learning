@@ -4,9 +4,9 @@ Source: Olga’s teacher. Filed 2026-11-16. No extras mixed in.
 
 Teacher listed two motion verbs (go / walk) with present paradigms and imperatives, plus **ყოველ (დღე)**, **ცენტრი**, **სავაჭრო ცენტრი**. Stored as sent. Teacher analysis for 1sg go: **მე მი + ვ + დი + ვარ**.
 
-## Grammar — go (imperative: **იდი** → **მიდი**)
+## Grammar — go / leave (imperative: **იდი** → **მიდი**)
 
-Teacher analysis: **მე მი + ვ + დი + ვარ**.
+Teacher analysis: **მე მი + ვ + დი + ვარ**. Present **მივდივარ…** = go and уходить. Imperative **მიდი** = go / leave.
 
 | Georgian | Teacher gloss |
 | --- | --- |
@@ -18,6 +18,8 @@ Teacher analysis: **მე მი + ვ + დი + ვარ**.
 | ისინი მიდიან | Они идут |
 
 Imperative: **იდი** → **მიდი**.
+
+Same verb, tenses already filed. Imperfect **მივდიოდი…** = was going / уходил ([Lesson 19](lesson-19.md)). Future leave **წავალ…** (пойду/поеду, уйду/уеду) is [Lesson 21](lesson-21.md). Completed past of leave **წავედი…** is [Lesson 22](lesson-22.md).
 
 ## Grammar — walk / go regularly (imperative: **ხოდი** → **დადი**)
 

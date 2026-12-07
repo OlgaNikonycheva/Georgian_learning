@@ -4,7 +4,9 @@ Source: Olga’s teacher. Filed 2026-11-23. No extras mixed in.
 
 Teacher listed imperfect / ongoing past for go and walk, and both imperfect and completed past for enter / exit (room and transport). Bathroom, laundry, kitchen, and **ქაცვი**. Stored as sent. Teacher omitted some pronouns; pronouns restored in the tables as usual.
 
-## Grammar — go, imperfect / ongoing past
+## Grammar — go / leave, imperfect / ongoing past
+
+**მივდიოდი…** = was going / уходил.
 
 | Georgian |
 | --- |

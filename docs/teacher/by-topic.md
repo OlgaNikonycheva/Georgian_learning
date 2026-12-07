@@ -1,6 +1,6 @@
 # Teacher material by topic
 
-Union of filed lessons 1–21. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
+Union of filed lessons 1–22. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
 
 Lesson files: [index](index.md). Combined dump: [all lessons](all-lessons.md). Keyword index: [grammar map](grammar-map.md).
 
@@ -68,6 +68,26 @@ Also in the Lesson 4 market dialogue: **გისმენთ** (Могу пом
 | გოგოები | Девочки | [1](lesson-01.md) |
 | ბიჭები | Мальчики | [1](lesson-01.md) |
 | დები | Сестры | [1](lesson-01.md) |
+| ბავშვი | Ребенок | [22](lesson-22.md) |
+| შვილი | Ребенок (собственный) (сын/дочь) | [22](lesson-22.md) |
+| ვაჟიშვილი | Сын | [22](lesson-22.md) |
+| ვაჟი | Юноша | [22](lesson-22.md) |
+| ქალიშვილი | Дочь | [22](lesson-22.md) |
+| ქალი | Женщина | [22](lesson-22.md) |
+| ქმარი | Муж | [22](lesson-22.md) |
+| ცოლი | Жена | [22](lesson-22.md) |
+| მეუღლე | Супруг/а | [22](lesson-22.md) |
+| კაცი | Мужчина | [22](lesson-22.md) |
+| სტუმარი | Гость | [22](lesson-22.md) |
+| სტუმრები | Гости | [22](lesson-22.md) |
+| სტუმრად | В гости | [22](lesson-22.md) |
+| ქალბატონი | Госпожа | [22](lesson-22.md) |
+| ბატონი | Господин | [22](lesson-22.md) |
+| მშობელი | Родитель | [22](lesson-22.md) |
+| მშობლები | Родители | [22](lesson-22.md) |
+| სამშობლო | Родина | [22](lesson-22.md) |
+
+**სტუმრები** and **მშობლები** are plurals. The teacher’s ! on those two words marks plural.
 
 ---
 
@@ -764,13 +784,15 @@ Phrase with this verb: **სად შემიძლია მოვსინ�
 
 ## Verbs: motion (go / walk / enter / exit)
 
-From [Lesson 17](lesson-17.md), [Lesson 18](lesson-18.md), [Lesson 19](lesson-19.md), and [Lesson 21](lesson-21.md). Paradigms only as the teacher sent them. Separate from [be / have / want / need / can](#verbs-be--have--want--need--can). Earlier lessons omitted some pronouns; those were restored as usual. L18 present; L19 past. L21 3sg present stays **მოდის** (teacher wrote no **ის**).
+From [Lesson 17](lesson-17.md), [Lesson 18](lesson-18.md), [Lesson 19](lesson-19.md), [Lesson 21](lesson-21.md), and [Lesson 22](lesson-22.md). Paradigms only as the teacher sent them. Separate from [be / have / want / need / can](#verbs-be--have--want--need--can). Earlier lessons omitted some pronouns; those were restored as usual. L18 present; L19 past. L21 3sg present stays **მოდის** (teacher wrote no **ის**). L22 is the completed past of leave.
 
-### Go **მიდის** ([Lesson 17](lesson-17.md))
+### Go / leave **მიდის** ([Lesson 17](lesson-17.md))
 
-Imperative: **იდი** → **მიდი**. Teacher 1sg: **მი + ვ + დი + ვარ**.
+Present **მივდივარ…** = go and уходить. Imperative: **იდი** → **მიდი** (go / leave). Teacher 1sg: **მი + ვ + დი + ვარ**.
 
 მე მივდივარ · შენ მიდიხარ · ის მიდის · ჩვენ მივდივართ · თქვენ მიდიხართ · ისინი მიდიან
+
+Imperfect **მივდიოდი…** = was going / уходил ([Lesson 19](lesson-19.md)). Future leave **წავალ…** (пойду/поеду, уйду/уеду): [Lesson 21](lesson-21.md). Completed past of leave **წავედი…**: [Lesson 22](lesson-22.md).
 
 ### Walk / go regularly **დადის** ([Lesson 17](lesson-17.md))
 
@@ -804,9 +826,11 @@ Imperative: **ადი**. Teacher gloss: ENTER transport / go up.
 
 ### Past of motion verbs ([Lesson 19](lesson-19.md))
 
-Imperfect / ongoing past and completed past as the teacher sent them. Go and walk: imperfect only (no completed forms given; none invented). Teacher 2pl **გიდიოდით** / **შევდიოდით** / **ავდიოდით** kept; flags under [notes vs regular Georgian](#notes-vs-regular-georgian).
+Imperfect / ongoing past and completed past as the teacher sent them. Walk: imperfect only (no completed form given; none invented). Go imperfect is was going / уходил; completed past of leave is the **წავედი** series in [Lesson 22](lesson-22.md), not a new **მიდი** paradigm. Teacher 2pl **გიდიოდით** / **შევდიოდით** / **ავდიოდით** kept; flags under [notes vs regular Georgian](#notes-vs-regular-georgian).
 
-#### Go — imperfect / ongoing past
+#### Go / leave — imperfect / ongoing past
+
+**მივდიოდი…** = was going / уходил.
 
 მე მივდიოდი · შენ მიდიოდი · ის მიდიოდა · ჩვენ მივდიოდით · თქვენ მიდიოდით · ისინი მიდიოდნენ
 
@@ -869,6 +893,12 @@ Teacher 2sg **შენ მიდიოდი** kept; usual you-were-coming is *
 #### Leave — future (Я пойду/поеду (уйду/уеду))
 
 მე წავალ · შენ წახვალ · ის წავა · ჩვენ წავალთ · თქვენ წახვალთ · ისინი წავლენ
+
+Completed past of leave (**წავედი…**) is [Lesson 22](lesson-22.md).
+
+#### Leave — completed (Я ушел/уехал/пошел/поехал) ([Lesson 22](lesson-22.md))
+
+მე წავედი · შენ წახვედი · ის წავიდა · ჩვენ წავედით · თქვენ წახვედით · ისინი წავიდნენ
 
 #### Come — future (Я приду/приеду)
 

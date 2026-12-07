@@ -1,11 +1,12 @@
 # Grammar and vocab map
 
-Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–21](all-lessons.md).
+Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–22](all-lessons.md).
 
 | Topic | Keywords | Where |
 | --- | --- | --- |
 | Greetings / farewells | გამარჯობათ, მადლობა, მშვიდობისა, შეხვედრამდე, არამიშავს, არაუშავს | [by topic](by-topic.md#greetings--farewells) · [4](lesson-04.md) · [8](lesson-08.md) · [14](lesson-14.md) · [16](lesson-16.md) |
-| Family / people | დედა მამა ოჯახი გოგო ბიჭი | [by topic](by-topic.md#family--people) · [1](lesson-01.md) |
+| Family / people | დედა მამა ოჯახი გოგო ბიჭი, ბავშვი, შვილი, სტუმარი, მშობელი, სამშობლო | [by topic](by-topic.md#family--people) · [1](lesson-01.md) · [22](lesson-22.md) |
+| Family / guests | ბავშვი, შვილი, ვაჟიშვილი, ვაჟი, ქალიშვილი, ქალი, ქმარი, ცოლი, მეუღლე, კაცი, სტუმარი, სტუმრები, სტუმრად, ქალბატონი, ბატონი, მშობელი, მშობლები, სამშობლო | [22](lesson-22.md) · [by topic](by-topic.md#family--people) |
 | ID / form | მისამართი, სახელი, გვარი, თარიღი, დაბადების თარიღი | [by topic](by-topic.md#id--form) · [16](lesson-16.md) |
 | Animals | ძაღლი კატა თხა ცხოველი | [by topic](by-topic.md#animals) · [7](lesson-07.md) |
 | Clothes / body | კაბა კურტუკი ხელი | [by topic](by-topic.md#clothes--body) · [9](lesson-09.md) |
@@ -59,14 +60,14 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Whose | ვისი | [13](lesson-13.md) · [15](lesson-15.md) · [by topic](by-topic.md#other-grammar--particles) |
 | Such / the same | ასეთი, ასეთივე, ესეთი | [13](lesson-13.md) · [15](lesson-15.md) |
 | Can | შემიძლია, შეგიძლია, შეუძლია, შეგვიძლია, შეგიძლიათ, შეუძლიათ | [15](lesson-15.md) · [by topic verbs](by-topic.md#verbs-be--have--want--need--can) |
-| Motion: go | მივდივარ, მიდიხარ, მიდის, მივდივართ, მიდიხართ, მიდიან, იდი, მიდი | [17](lesson-17.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
+| Motion: go / leave (уходить) | მივდივარ, მიდიხარ, მიდის, მივდივართ, მიდიხართ, მიდიან, იდი, მიდი | present = go and уходить. [17](lesson-17.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
 | Motion: walk | დავდივარ, დადიხარ, დადის, დავდივართ, დადიხართ, დადიან, ხოდი, დადი | [17](lesson-17.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
 | Motion: exit a room | გავდივარ, გადიხარ, გადის, გავდივართ, გადიხართ, გადიან, გადი | [18](lesson-18.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
 | Motion: enter a room | შევდივარ, შედიხარ, შედის, შევდივართ, შედიხართ, შედიან, შედი | [18](lesson-18.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
 | Motion: exit transport / go down | ჩავდივარ, ჩადიხარ, ჩადის, ჩავდივართ, ჩადიხართ, ჩადიან, ჩადი | [18](lesson-18.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
 | Motion: enter transport / go up | ავდივარ, ადიხარ, ადის, ავდივართ, ადიხართ, ადიან, ადი | [18](lesson-18.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
-| Motion past | imperfect / ongoing and completed enter-exit; go/walk imperfect only | [19](lesson-19.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
-| Motion imperfect: go | მივდიოდი, მიდიოდი, მიდიოდა, მივდიოდით, მიდიოდით, მიდიოდნენ | [19](lesson-19.md) |
+| Motion past | imperfect / ongoing and completed enter-exit; go imperfect (уходил); walk imperfect only; leave completed წავედი | [19](lesson-19.md) · [22](lesson-22.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
+| Motion imperfect: go / leave (уходил) | მივდიოდი, მიდიოდი, მიდიოდა, მივდიოდით, მიდიოდით, მიდიოდნენ | was going / уходил. [19](lesson-19.md) |
 | Motion imperfect: walk | დავდიოდი, დადიოდი, დადიოდა, დავდიოდით, დადიოდით, დადიოდნენ | [19](lesson-19.md) |
 | Motion imperfect: exit room | გავდიოდი, გადიოდი, გადიოდა, გავდიოდით, გიდიოდით, გადიოდნენ | [19](lesson-19.md) |
 | Motion completed: exit room | გავედი, გახვედი, გავიდა, გავედით, გახვედით, გავიდნენ | [19](lesson-19.md) |
@@ -79,7 +80,8 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Come present | მოვდივარ, მოდიხარ, მოდის, მოვდივართ, მოდიხართ, მიდიან | [21](lesson-21.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
 | Come imperfect | მოვდიოდი, მიდიოდი, მოდიოდა, მოვდიოდით, მოდიოდით, მოდიოდნენ | [21](lesson-21.md) |
 | Come completed | მოვედი, მოხვედი, მოვიდა, მოვედით, მოხვედით, მოვიდნენ | [21](lesson-21.md) |
-| Leave future | წავალ, წახვალ, წავა, წავალთ, წახვალთ, წავლენ | [21](lesson-21.md) |
+| Leave future | წავალ, წახვალ, წავა, წავალთ, წახვალთ, წავლენ | [21](lesson-21.md) · completed [22](lesson-22.md) |
+| Leave completed | წავედი, წახვედი, წავიდა, წავედით, წახვედით, წავიდნენ | [22](lesson-22.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
 | Come future | მოვალ, მოხვალ, მოვა, მოვალთ, მოხვალთ, მოვლენ | [21](lesson-21.md) |
 | Walk / ride (noun) | სიარული | [21](lesson-21.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
 | Set off (noun) | წასვლა | [21](lesson-21.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |

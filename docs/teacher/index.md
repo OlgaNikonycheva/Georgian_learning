@@ -2,11 +2,11 @@
 
 Source of truth: only material Olga sends from class. One file per lesson. Do not mix in extras.
 
-Combined dump: [all lessons 1–21](all-lessons.md). Topic regroup: [by topic](by-topic.md). Keyword index: [grammar map](grammar-map.md).
+Combined dump: [all lessons 1–22](all-lessons.md). Topic regroup: [by topic](by-topic.md). Keyword index: [grammar map](grammar-map.md).
 
 Olga’s path (when sent): [learning path](../learning-path.md).
 
-Lesson 16 replies/ID/calendar/time filed 2026-11-16; topic lists merged in [by-topic](by-topic.md). Lesson 17 motion verbs (go / walk) filed 2026-11-16. Lesson 18 enter/exit room and transport, from/until filed 2026-11-22. Lesson 19 motion past (imperfect and completed) and bathroom / laundry / kitchen vocab filed 2026-11-23. Lesson 20 ordinals and thousands filed 2026-11-30. Lesson 21 come and leave filed 2026-12-03.
+Lesson 16 replies/ID/calendar/time filed 2026-11-16; topic lists merged in [by-topic](by-topic.md). Lesson 17 motion verbs (go / walk) filed 2026-11-16. Lesson 18 enter/exit room and transport, from/until filed 2026-11-22. Lesson 19 motion past (imperfect and completed) and bathroom / laundry / kitchen vocab filed 2026-11-23. Lesson 20 ordinals and thousands filed 2026-11-30. Lesson 21 come and leave filed 2026-12-03. Lesson 22 family, guests, and completed leave **წავედი** filed 2026-12-07. **მიდი** also means уходить in the tenses already filed.
 
 - [Lesson 1](lesson-01.md) — family, home/school objects, pronouns, plural **-ები**, **-ში** / **-ზე**, present «to be» (only **არის** in examples)
 - [Lesson 2](lesson-02.md) — places, days and dates (**-ს**, **-მდე**), სამსახური / მუშაობა, past «to be» **ვიყავი**
@@ -24,8 +24,9 @@ Lesson 16 replies/ID/calendar/time filed 2026-11-16; topic lists merged in [by-t
 - [Lesson 14](lesson-14.md) — dishes (**ჭურჭელი**); **შეხვედრამდე**; **კონა**
 - [Lesson 15](lesson-15.md) — **ვისი**; dairy; shopping/try-on; **შემიძლია**; **საკმარისი** / **მეყოფა**
 - [Lesson 16](lesson-16.md) — **არამიშავს** / **არაუშავს**; ID/form; **ამ** / **იმ**; seasons and months (**იანვარს**, not **-ში**); time words **როდის** / **ხანი**; **მზად**
-- [Lesson 17](lesson-17.md) — go **მივდივარ** (imperative **იდი** → **მიდი**); walk **დავდივარ** (imperative **ხოდი** → **დადი**); **ყოველ (დღე)**; **ცენტრი** / **სავაჭრო ცენტრი**
+- [Lesson 17](lesson-17.md) — go / leave **მივდივარ** (present = go and уходить; imperative **იდი** → **მიდი**); imperfect **მივდიოდი** (was going / уходил) in [19](lesson-19.md); future leave **წავალ** in [21](lesson-21.md); completed leave **წავედი** in [22](lesson-22.md); walk **დავდივარ** (imperative **ხოდი** → **დადი**); **ყოველ (დღე)**; **ცენტრი** / **სავაჭრო ცენტრი**
 - [Lesson 18](lesson-18.md) — exit room **გავდივარ** (imperative **გადი**); enter room **შევდივარ** (**შედი**); exit transport / go down **ჩავდივარ** (**ჩადი**); enter transport / go up **ავდივარ** (**ადი**); **-იდან** / **-დან**; **-ამდე** / **-მდე**; **მეტრო**; past in [19](lesson-19.md)
-- [Lesson 19](lesson-19.md) — imperfect / ongoing past **მივდიოდი** / **დავდიოდი** / enter-exit; completed **გავედი** / **შევედი** / **ჩავედი** / **ავედი**; bathroom, laundry, kitchen; **ქაცვი**
+- [Lesson 19](lesson-19.md) — imperfect / ongoing past **მივდიოდი** (was going / уходил) / **დავდიოდი** / enter-exit; completed **გავედი** / **შევედი** / **ჩავედი** / **ავედი**; bathroom, laundry, kitchen; **ქაცვი**
 - [Lesson 20](lesson-20.md) — ordinals **პირველი**, **მე** + number minus ending + **ე** (2nd–19th and round 20 / 40 / 60 / 80 / 100); **მეორე … მეცხრამეტე**; 22nd **ორმოცდამეორე**; 30th **ოცდამეათე**; thousands **ათასი**, **ათას ორას ოცდათერთმეტი**, **ორ ათას  ოთხას ორმოცდათექვსმეტი**
-- [Lesson 21](lesson-21.md) — come present **მოვდივარ** (3sg **მოდის** only; 3pl **მიდიან**); imperfect **მოვდიოდი** (2sg **მიდიოდი**); completed **მოვედი**; future leave **წავალ**; future come **მოვალ**; **ბინა**; **სიარული**; **წასვლა**
+- [Lesson 21](lesson-21.md) — come present **მოვდივარ** (3sg **მოდის** only; 3pl **მიდიან**); imperfect **მოვდიოდი** (2sg **მიდიოდი**); completed **მოვედი**; future leave **წავალ** (completed leave **წავედი** in [22](lesson-22.md)); future come **მოვალ**; **ბინა**; **სიარული**; **წასვლა**
+- [Lesson 22](lesson-22.md) — family and guests (**ბავშვი**, **შვილი**, **ვაჟიშვილი**, **ვაჟი**, **ქალიშვილი**, **ქალი**, **ქმარი**, **ცოლი**, **მეუღლე**, **კაცი**, **სტუმარი** / **სტუმრები**, **სტუმრად**, **ქალბატონი**, **ბატონი**, **მშობელი** / **მშობლები**, **სამშობლო**); completed leave **წავედი** / **წახვედი** / **წავიდა** / **წავედით** / **წახვედით** / **წავიდნენ**

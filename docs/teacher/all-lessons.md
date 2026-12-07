@@ -1,6 +1,6 @@
-# All teacher lessons (1–21)
+# All teacher lessons (1–22)
 
-Dump of filed notes as of 2026-12-03. Source: Olga’s teacher. One file per lesson lives beside this dump. Topic regroup: [by topic](by-topic.md).
+Dump of filed notes as of 2026-12-07. Source: Olga’s teacher. One file per lesson lives beside this dump. Topic regroup: [by topic](by-topic.md).
 
 Topic index: [grammar map](grammar-map.md).
 
@@ -25,6 +25,7 @@ Topic index: [grammar map](grammar-map.md).
 - [Lesson 19](#lesson-19)
 - [Lesson 20](#lesson-20)
 - [Lesson 21](#lesson-21)
+- [Lesson 22](#lesson-22)
 
 ---
 
@@ -1037,9 +1038,9 @@ Source: Olga’s teacher. Filed 2026-11-16. No extras mixed in.
 
 Teacher listed two motion verbs (go / walk) with present paradigms and imperatives, plus **ყოველ (დღე)**, **ცენტრი**, **სავაჭრო ცენტრი**. Stored as sent. Teacher analysis for 1sg go: **მე მი + ვ + დი + ვარ**.
 
-## Grammar — go (imperative: **იდი** → **მიდი**)
+## Grammar — go / leave (imperative: **იდი** → **მიდი**)
 
-Teacher analysis: **მე მი + ვ + დი + ვარ**.
+Teacher analysis: **მე მი + ვ + დი + ვარ**. Present **მივდივარ…** = go and уходить. Imperative **მიდი** = go / leave.
 
 | Georgian | Teacher gloss |
 | --- | --- |
@@ -1051,6 +1052,8 @@ Teacher analysis: **მე მი + ვ + დი + ვარ**.
 | ისინი მიდიან | Они идут |
 
 Imperative: **იდი** → **მიდი**.
+
+Same verb, tenses already filed. Imperfect **მივდიოდი…** = was going / уходил ([Lesson 19](lesson-19.md)). Future leave **წავალ…** (пойду/поеду, уйду/уеду) is [Lesson 21](lesson-21.md). Completed past of leave **წავედი…** is [Lesson 22](lesson-22.md).
 
 ## Grammar — walk / go regularly (imperative: **ხოდი** → **დადი**)
 
@@ -1189,7 +1192,9 @@ Source: Olga’s teacher. Filed 2026-11-23. No extras mixed in.
 
 Teacher listed imperfect / ongoing past for go and walk, and both imperfect and completed past for enter / exit (room and transport). Bathroom, laundry, kitchen, and **ქაცვი**. Stored as sent. Teacher omitted some pronouns; pronouns restored in the tables as usual.
 
-## Grammar — go, imperfect / ongoing past
+## Grammar — go / leave, imperfect / ongoing past
+
+**მივდიოდი…** = was going / уходил.
 
 | Georgian |
 | --- |
@@ -1483,6 +1488,8 @@ Teacher listed apartment, the nouns walk/ride and set off, and come / leave para
 | თქვენ წახვალთ | Вы |
 | ისინი წავლენ | Они |
 
+Completed past of leave (**წავედი…**) is [Lesson 22](lesson-22.md).
+
 ## Grammar — come, future (Я приду/приеду)
 
 | Georgian | Teacher gloss |
@@ -1500,3 +1507,49 @@ Teacher forms kept. Short flags only:
 
 - **ისინი მიდიან** (present come) — usual they-come present is **მოდიან**.
 - **შენ მიდიოდი** (imperfect come) — usual you-were-coming is **მოდიოდი**.
+
+---
+
+# Lesson 22
+
+Source: Olga’s teacher. Filed 2026-12-07. No extras mixed in.
+
+Teacher listed family and guest words, and the completed past of leave. Stored as sent. The mark on **სტუმრები** and **მშობლები** means plural (Гости, Родители), not an exclamation. Present go / leave **მივდივარ…** and imperative **მიდი** are [Lesson 17](lesson-17.md). Imperfect **მივდიოდი…** (was going / уходил) is [Lesson 19](lesson-19.md). Future leave **წავალ…** (пойду/поеду, уйду/уеду) is [Lesson 21](lesson-21.md).
+
+## Vocabulary
+
+| Georgian | Teacher gloss |
+| --- | --- |
+| ბავშვი | Ребенок |
+| შვილი | Ребенок (собственный) (сын/дочь) |
+| ვაჟიშვილი | Сын |
+| ვაჟი | Юноша |
+| ქალიშვილი | Дочь |
+| ქალი | Женщина |
+| ქმარი | Муж |
+| ცოლი | Жена |
+| მეუღლე | Супруг/а |
+| კაცი | Мужчина |
+| სტუმარი | Гость |
+| სტუმრები | Гости |
+| სტუმრად | В гости |
+| ქალბატონი | Госпожа |
+| ბატონი | Господин |
+| მშობელი | Родитель |
+| მშობლები | Родители |
+| სამშობლო | Родина |
+
+## Grammar — leave, completed (Я ушел/уехал/пошел/поехал)
+
+| Georgian | Teacher gloss |
+| --- | --- |
+| მე წავედი | Я ушел/уехал/пошел/поехал |
+| შენ წახვედი | Ты |
+| ის წავიდა | Он/она |
+| ჩვენ წავედით | Мы |
+| თქვენ წახვედით | Вы |
+| ისინი წავიდნენ | Они |
+
+## Notes vs regular Georgian
+
+Teacher forms kept. No form in this lesson looks off against usual Georgian.

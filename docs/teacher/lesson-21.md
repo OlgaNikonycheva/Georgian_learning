@@ -56,6 +56,8 @@ Teacher listed apartment, the nouns walk/ride and set off, and come / leave para
 | თქვენ წახვალთ | Вы |
 | ისინი წავლენ | Они |
 
+Completed past of leave (**წავედი…**) is [Lesson 22](lesson-22.md).
+
 ## Grammar — come, future (Я приду/приеду)
 
 | Georgian | Teacher gloss |
