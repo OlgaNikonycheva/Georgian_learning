@@ -1,6 +1,6 @@
-# All teacher lessons (1–22)
+# All teacher lessons (1–23)
 
-Dump of filed notes as of 2026-12-07. Source: Olga’s teacher. One file per lesson lives beside this dump. Topic regroup: [by topic](by-topic.md).
+Dump of filed notes as of 2026-12-13. Source: Olga’s teacher. One file per lesson lives beside this dump. Topic regroup: [by topic](by-topic.md).
 
 Topic index: [grammar map](grammar-map.md).
 
@@ -26,6 +26,7 @@ Topic index: [grammar map](grammar-map.md).
 - [Lesson 20](#lesson-20)
 - [Lesson 21](#lesson-21)
 - [Lesson 22](#lesson-22)
+- [Lesson 23](#lesson-23)
 
 ---
 
@@ -1553,3 +1554,28 @@ Teacher listed family and guest words, and the completed past of leave. Stored a
 ## Notes vs regular Georgian
 
 Teacher forms kept. No form in this lesson looks off against usual Georgian.
+
+---
+
+# Lesson 23
+
+Source: Olga’s teacher. Filed 2026-12-13. No extras mixed in.
+
+Teacher listed now (both spellings), lesson, light/open, dark, and two words for closed. Stored as sent. **ახლოს** (Близко) is [Lesson 16](lesson-16.md), not «сейчас».
+
+## Vocabulary
+
+| Georgian | Teacher gloss |
+| --- | --- |
+| ეხლა / ახლა | Сейчас |
+| გაკვეთილი | Урок |
+| ღია | Светлый / открытый |
+| მუქი | Темный |
+| დაკეტილი | Закрыт (расписание) |
+| დახურული | совсем закрыт |
+
+## Notes vs regular Georgian
+
+Teacher forms kept. Short flag only:
+
+- **ეხლა** — usual spelling of «сейчас» is **ახლა**. Teacher listed both.

@@ -1,6 +1,6 @@
 # Grammar and vocab map
 
-Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–22](all-lessons.md).
+Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–23](all-lessons.md).
 
 | Topic | Keywords | Where |
 | --- | --- | --- |
@@ -16,17 +16,17 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Kitchen | ღუმელი, გაზქურა, მიკროტალღური, ნიჟარა, ფქვილი, ჭურჭლის სარეცხი მანქანა | [by topic](by-topic.md#kitchen) · [19](lesson-19.md) |
 | Bathroom / hygiene | შამპუნი, საპონი, კბილის ჯაგრისი, სარკე, თმის საშრობი | [by topic](by-topic.md#bathroom--hygiene) · [19](lesson-19.md) |
 | Laundry | რეცხვა, სარეცხი მანქანა, რეცხვის ბალზამი | [by topic](by-topic.md#laundry) · [19](lesson-19.md) |
-| Places / work | კაფე კინო თეატრი ბაზარი სამსახური, ცენტრი, სავაჭრო ცენტრი | [by topic](by-topic.md#places--work) · [2](lesson-02.md) · [17](lesson-17.md) |
+| Places / work | კაფე კინო თეატრი ბაზარი სამსახური, ცენტრი, სავაჭრო ცენტრი, გაკვეთილი | [by topic](by-topic.md#places--work) · [2](lesson-02.md) · [17](lesson-17.md) · [23](lesson-23.md) |
 | Transport | მანქანა ავტობუსი მარშრუტკა ველოსიპედი, მეტრო | [by topic](by-topic.md#transport) · [1](lesson-01.md) · [2](lesson-02.md) · [8](lesson-08.md) · [18](lesson-18.md) |
 | Home / objects | მაგიდა სკამი კარადა მაცივარი, ბინა | [by topic](by-topic.md#home--objects) · [1](lesson-01.md) · [10](lesson-10.md) · [13](lesson-13.md) · [21](lesson-21.md) |
-| Time of day | დილა საღამო შუა დღე ღამე, როდის, დრო, მალე, ხანი, ახლოს, შორს | [by topic](by-topic.md#time-of-day) · [8](lesson-08.md) · [16](lesson-16.md) |
+| Time of day | დილა საღამო შუა დღე ღამე, როდის, დრო, მალე, ხანი, ახლოს, შორს, ეხლა, ახლა | [by topic](by-topic.md#time-of-day) · [8](lesson-08.md) · [16](lesson-16.md) · [23](lesson-23.md) |
 | Days of the week | ორშაბათს, -მდე, დღეს ხვალ, ყოველ დღე | [by topic](by-topic.md#days-of-the-week--calendar) · [2](lesson-02.md) · [17](lesson-17.md) |
 | Seasons / months | წელიწადი, წელი, თვე, ზამთარი, იანვარი, დეკემბერი | [by topic](by-topic.md#days-of-the-week--calendar) · [16](lesson-16.md) |
 | Months in | იანვარს, მარტს, ივლისს (not -ში) | [16](lesson-16.md) · [by topic](by-topic.md#days-of-the-week--calendar) |
 | Weather / temperature | ამინდი, ცივა, თბილა, ცხელა, გრილა | [by topic](by-topic.md#weather--temperature) · [13](lesson-13.md) |
 | Weather with -თან | ძმასთან არის ცივა, დედასთან არის თბილა | [by topic](by-topic.md#weather--temperature) · [13](lesson-13.md) |
-| Colours | ფერი, ცისფერი, ვარდისფერი | [by topic](by-topic.md#colours) · [3](lesson-03.md) |
-| Adjectives / adverbs | კარგი კარგად, დიდ სახლში, გრძელი, მზად | [by topic](by-topic.md#adjectives--adverbs) · [3](lesson-03.md) · [11](lesson-11.md) · [16](lesson-16.md) |
+| Colours | ფერი, ცისფერი, ვარდისფერი, ღია, მუქი | [by topic](by-topic.md#colours) · [3](lesson-03.md) · light/dark [23](lesson-23.md) |
+| Adjectives / adverbs | კარგი კარგად, დიდ სახლში, გრძელი, მზად, ღია, მუქი, დაკეტილი, დახურული | [by topic](by-topic.md#adjectives--adverbs) · [3](lesson-03.md) · [11](lesson-11.md) · [16](lesson-16.md) · [23](lesson-23.md) |
 | Numbers / ordinals | პირველი, მეორე … მეცხრამეტე, ორმოცდამეორე, ოცდამეათე, ათასი | [by topic](by-topic.md#numbers--ordinals) · [20](lesson-20.md) |
 | Pronouns | მე შენ ის ჩვენ თქვენ ისინი | [by topic](by-topic.md#pronouns--possessives) · [1](lesson-01.md) |
 | Possessives / whose | ჩემი შენი მისი ვისი | [by topic](by-topic.md#pronouns--possessives) · [3](lesson-03.md) · [13](lesson-13.md) · [15](lesson-15.md) |
@@ -96,8 +96,14 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Replies (affairs / no problem) | არამიშავს, არაუშავს | [16](lesson-16.md) · [by topic](by-topic.md#greetings--farewells) |
 | ID / form words | მისამართი, სახელი, გვარი, თარიღი | [16](lesson-16.md) · [by topic](by-topic.md#id--form) |
 | Year / seasons / months | წელიწადი, წელი, წელს, თვე, ზამთარი, იანვარი, იანვარს | [16](lesson-16.md) · [by topic](by-topic.md#days-of-the-week--calendar) |
-| Time words | როდის, დრო, მალე, ხანი, რამდენ ხანში, ახლოს, შორს | [16](lesson-16.md) · [by topic](by-topic.md#time-of-day) |
+| Time words | როდის, დრო, მალე, ხანი, რამდენ ხანში, ახლოს, შორს, ეხლა, ახლა | [16](lesson-16.md) · [23](lesson-23.md) · [by topic](by-topic.md#time-of-day) |
 | Ready | მზად | [16](lesson-16.md) · [by topic](by-topic.md#adjectives--adverbs) |
 | Every (day) | ყოველ, ყოველ დღე | [17](lesson-17.md) · [by topic](by-topic.md#days-of-the-week--calendar) |
 | Centre | ცენტრი, სავაჭრო ცენტრი | [17](lesson-17.md) · [by topic](by-topic.md#places--work) |
 | Metro | მეტრო | [18](lesson-18.md) · [by topic](by-topic.md#transport) |
+| Now | ეხლა, ახლა | [23](lesson-23.md) · [by topic](by-topic.md#time-of-day) |
+| Lesson (class) | გაკვეთილი | [23](lesson-23.md) · [by topic](by-topic.md#places--work) |
+| Light / open | ღია | [23](lesson-23.md) · [by topic](by-topic.md#adjectives--adverbs) |
+| Dark | მუქი | [23](lesson-23.md) · [by topic](by-topic.md#adjectives--adverbs) |
+| Closed (schedule) | დაკეტილი | [23](lesson-23.md) · [by topic](by-topic.md#adjectives--adverbs) |
+| Fully closed | დახურული | [23](lesson-23.md) · [by topic](by-topic.md#adjectives--adverbs) |

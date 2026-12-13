@@ -1,6 +1,6 @@
 # Teacher material by topic
 
-Union of filed lessons 1–22. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
+Union of filed lessons 1–23. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
 
 Lesson files: [index](index.md). Combined dump: [all lessons](all-lessons.md). Keyword index: [grammar map](grammar-map.md).
 
@@ -318,6 +318,7 @@ From [Lesson 14](lesson-14.md). Fridge **მაცივარი** is under [ho
 | ზოოპარკი | Зоопарк | [8](lesson-08.md) |
 | ცენტრი | центр | [17](lesson-17.md) |
 | სავაჭრო ცენტრი | торговый центр | [17](lesson-17.md) |
+| გაკვეთილი | Урок | [23](lesson-23.md) |
 
 ---
 
@@ -416,7 +417,7 @@ From [Lesson 19](lesson-19.md). Fridge **მაცივარი** stays under 
 
 ## Time of day
 
-From [Lesson 8](lesson-08.md), plus **დღე** from [Lesson 2](lesson-02.md). Time words from [Lesson 16](lesson-16.md) stay here (**როდის**, **დრო**, **მალე**, **ხანი**, **ახლოს** / **შორს**). Seasons and months stay under [days of the week / calendar](#days-of-the-week--calendar).
+From [Lesson 8](lesson-08.md), plus **დღე** from [Lesson 2](lesson-02.md). Time words from [Lesson 16](lesson-16.md) stay here (**როდის**, **დრო**, **მალე**, **ხანი**, **ახლოს** / **შორს**). Now **ეხლა** / **ახლა** from [Lesson 23](lesson-23.md) stays here. Seasons and months stay under [days of the week / calendar](#days-of-the-week--calendar).
 
 | Georgian | Teacher gloss | Lesson |
 | --- | --- | --- |
@@ -434,6 +435,7 @@ From [Lesson 8](lesson-08.md), plus **დღე** from [Lesson 2](lesson-02.md).
 | შორს | Далеко | [16](lesson-16.md) |
 | ხანი | Период | [16](lesson-16.md) |
 | რამდენ ხანში | Через сколько | [16](lesson-16.md) |
+| ეხლა / ახლა | Сейчас | [23](lesson-23.md) |
 
 ---
 
@@ -535,6 +537,8 @@ From [Lesson 3](lesson-03.md). Colour-source nouns stay here with the colour.
 | ბეჟი | Бежевый |
 | კრემისფერი | Кремовый |
 
+Light / dark (**ღია**, **მუქი**) are under [adjectives](#adjectives--adverbs) ([Lesson 23](lesson-23.md)).
+
 ---
 
 ## Adjectives / adverbs
@@ -571,6 +575,10 @@ From [Lesson 3](lesson-03.md). Colour-source nouns stay here with the colour.
 | ასეთი / ესეთი | такой (такой хороший!) / Такое | [13](lesson-13.md) · [15](lesson-15.md) |
 | ასეთივე | такое же (хочу такое же платье) | [13](lesson-13.md) |
 | მზად | Готов / готово / готовый | [16](lesson-16.md) |
+| ღია | Светлый / открытый | [23](lesson-23.md) |
+| მუქი | Темный | [23](lesson-23.md) |
+| დაკეტილი | Закрыт (расписание) | [23](lesson-23.md) |
+| დახურული | совсем закрыт | [23](lesson-23.md) |
 
 Teacher rule ([Lesson 11](lesson-11.md)): if a preposition stands before the adjective, the adjective drops its last letter, and the preposition is added to the noun — **დიდ სახლში**.
 
@@ -982,3 +990,4 @@ Teacher forms kept as filed. These look off against usual Georgian; do not rewri
 - **ორ ათას** (L20, 2456) — usual two thousand is **ორი ათასი**.
 - **ისინი მიდიან** (L21, present come) — usual they-come present is **მოდიან**.
 - **შენ მიდიოდი** (L21, imperfect come) — usual you-were-coming is **მოდიოდი**.
+- **ეხლა** (L23) — usual spelling of «сейчас» is **ახლა**. Teacher listed both.
