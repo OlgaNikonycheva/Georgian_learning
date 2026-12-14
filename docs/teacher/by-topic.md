@@ -1,6 +1,6 @@
 # Teacher material by topic
 
-Union of filed lessons 1–23. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
+Union of filed lessons 1–24. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
 
 Lesson files: [index](index.md). Combined dump: [all lessons](all-lessons.md). Keyword index: [grammar map](grammar-map.md).
 
@@ -42,6 +42,8 @@ Lesson files: [index](index.md). Combined dump: [all lessons](all-lessons.md). K
 | გამარჯობათ | Здравствуйте | [4](lesson-04.md) |
 | მადლობა | Спасибо | [4](lesson-04.md) |
 | კიბატონო | Да, конечно | [4](lesson-04.md) |
+| რა თქმა უნდა | Конечно | [24](lesson-24.md) |
+| კიბათონო | synonym of რა თქმა უნდა (not locked) | [24](lesson-24.md) |
 | მობრძანდით / მოდით | Пройдите — მობრძანდით / მოდით (просто) | [5](lesson-05.md) |
 | მშვიდობისა | Доброе / спокойное | [8](lesson-08.md) |
 | შეხვედრამდე | До встречи | [14](lesson-14.md) |
@@ -269,6 +271,7 @@ Market pay phrases stay under [market / payment](#market--payment).
 | კონა | Пучок | [14](lesson-14.md) |
 | პროდუქტი | Продукты | [15](lesson-15.md) |
 | პროდუქცია | Продукция | [15](lesson-15.md) |
+| შიგთავსი | Состав (продукции) | [24](lesson-24.md) |
 | რძის პროდუქცია | Молочная продукция | [15](lesson-15.md) |
 | რძე | Молоко | [15](lesson-15.md) |
 | ხაჭო | Творог | [15](lesson-15.md) |
@@ -579,6 +582,7 @@ Light / dark (**ღია**, **მუქი**) are under [adjectives](#adjective
 | მუქი | Темный | [23](lesson-23.md) |
 | დაკეტილი | Закрыт (расписание) | [23](lesson-23.md) |
 | დახურული | совсем закрыт | [23](lesson-23.md) |
+| დროებით | до скорого / временно (not locked) | [24](lesson-24.md) |
 
 Teacher rule ([Lesson 11](lesson-11.md)): if a preposition stands before the adjective, the adjective drops its last letter, and the preposition is added to the noun — **დიდ სახლში**.
 
@@ -784,6 +788,27 @@ Notebook prefixes: მე **მ-** · შენ **გ-** · მას — · ჩ
 
 Phrase with this verb: **სად შემიძლია მოვსინჯო** — Где бы я могла примерить ([Lesson 15](lesson-15.md)).
 
+### Like **მომწონს** ([Lesson 24](lesson-24.md))
+
+| Georgian | Teacher gloss |
+| --- | --- |
+| მე მომწონს | Мне нравится |
+| შენ მოგწონს | Тебе нравится |
+| მას მოსწონს | Ему/ей нравится |
+| ჩვენ მოგვწონს | Нам нравится |
+| თქვენ მოგწონთ | Вам нравится |
+| მათ მოსწონთ | Им нравится |
+
+### Think / take / tell ([Lesson 24](lesson-24.md))
+
+| Georgian | Teacher gloss |
+| --- | --- |
+| მე ვფიქრობ | Мне кажется / я думаю |
+| მე ავიღებ | Я возьму |
+| მითხარით | Скажите мне |
+| მითხარი | Скажи ты мне |
+| მე მოვიფიქრებ | Я подумаю (not locked) |
+
 ### Negation
 
 **არ** + verb ([Lesson 4](lesson-04.md)).
@@ -957,6 +982,7 @@ Full dialogue: [Lesson 4](lesson-04.md).
 | რატომ | Почему | [12](lesson-12.md) |
 | ვისი? | Чей? Чья? Чьё? Чьи? | [13](lesson-13.md) · [15](lesson-15.md) |
 | სხვა | Другое | [15](lesson-15.md) |
+| რაღაცა | Что-то (не конкретное / абстрактное) | [24](lesson-24.md) |
 
 ---
 
@@ -991,3 +1017,6 @@ Teacher forms kept as filed. These look off against usual Georgian; do not rewri
 - **ისინი მიდიან** (L21, present come) — usual they-come present is **მოდიან**.
 - **შენ მიდიოდი** (L21, imperfect come) — usual you-were-coming is **მოდიოდი**.
 - **ეხლა** (L23) — usual spelling of «сейчас» is **ახლა**. Teacher listed both.
+- **კიბათონო** (L24) — synonym of **რა თქმა უნდა**, written **კიბათონო**. Usual spelling is **კი ბატონო** (ტ, as in **ბატონი**). Not replaced. Not locked.
+- **დროებით** (L24) glossed «до скорого / временно». The word means «временно» only. «До скорого» as goodbye is **ნახვამდის**. Goodbye gloss not locked.
+- **მე მოვიფიქრებ** (L24) given for «я подумаю». That form usually means «придумаю / come up with». Plain «я подумаю» is **ვიფიქრებ**. Teacher form kept and flagged. **ვიფიქრებ** was not taught here.

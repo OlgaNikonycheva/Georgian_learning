@@ -1,17 +1,17 @@
 # Grammar and vocab map
 
-Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–23](all-lessons.md).
+Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–24](all-lessons.md).
 
 | Topic | Keywords | Where |
 | --- | --- | --- |
-| Greetings / farewells | გამარჯობათ, მადლობა, მშვიდობისა, შეხვედრამდე, არამიშავს, არაუშავს | [by topic](by-topic.md#greetings--farewells) · [4](lesson-04.md) · [8](lesson-08.md) · [14](lesson-14.md) · [16](lesson-16.md) |
+| Greetings / farewells | გამარჯობათ, მადლობა, მშვიდობისა, შეხვედრამდე, არამიშავს, არაუშავს, რა თქმა უნდა | [by topic](by-topic.md#greetings--farewells) · [4](lesson-04.md) · [8](lesson-08.md) · [14](lesson-14.md) · [16](lesson-16.md) · [24](lesson-24.md) |
 | Family / people | დედა მამა ოჯახი გოგო ბიჭი, ბავშვი, შვილი, სტუმარი, მშობელი, სამშობლო | [by topic](by-topic.md#family--people) · [1](lesson-01.md) · [22](lesson-22.md) |
 | Family / guests | ბავშვი, შვილი, ვაჟიშვილი, ვაჟი, ქალიშვილი, ქალი, ქმარი, ცოლი, მეუღლე, კაცი, სტუმარი, სტუმრები, სტუმრად, ქალბატონი, ბატონი, მშობელი, მშობლები, სამშობლო | [22](lesson-22.md) · [by topic](by-topic.md#family--people) |
 | ID / form | მისამართი, სახელი, გვარი, თარიღი, დაბადების თარიღი | [by topic](by-topic.md#id--form) · [16](lesson-16.md) |
 | Animals | ძაღლი კატა თხა ცხოველი | [by topic](by-topic.md#animals) · [7](lesson-07.md) |
 | Clothes / body | კაბა კურტუკი ხელი | [by topic](by-topic.md#clothes--body) · [9](lesson-09.md) |
 | Shopping / clothes phrases | მოვსინჯო, გიხდება, ფასდაკლება, ესეთი/ასეთი | [by topic](by-topic.md#shopping--clothes-phrases) · [13](lesson-13.md) · [15](lesson-15.md) |
-| Food / fruit / veg / dairy | ფორთოხალი ნიორი რძე ყველი ნაყინი კონა, ქაცვი | [by topic](by-topic.md#food--fruit--vegetables) · [1](lesson-01.md) · [3](lesson-03.md) · [6](lesson-06.md) · [14](lesson-14.md) · [15](lesson-15.md) · [19](lesson-19.md) |
+| Food / fruit / veg / dairy | ფორთოხალი ნიორი რძე ყველი ნაყინი კონა, ქაცვი, შიგთავსი | [by topic](by-topic.md#food--fruit--vegetables) · [1](lesson-01.md) · [3](lesson-03.md) · [6](lesson-06.md) · [14](lesson-14.md) · [15](lesson-15.md) · [19](lesson-19.md) · [24](lesson-24.md) |
 | Dishes / tableware | ჭურჭელი თეფში ჭიქა კოვზი დანა ჩანგალი ქვაბი ტაფა | [by topic](by-topic.md#dishes--tableware) · [14](lesson-14.md) |
 | Kitchen | ღუმელი, გაზქურა, მიკროტალღური, ნიჟარა, ფქვილი, ჭურჭლის სარეცხი მანქანა | [by topic](by-topic.md#kitchen) · [19](lesson-19.md) |
 | Bathroom / hygiene | შამპუნი, საპონი, კბილის ჯაგრისი, სარკე, თმის საშრობი | [by topic](by-topic.md#bathroom--hygiene) · [19](lesson-19.md) |
@@ -107,3 +107,13 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Dark | მუქი | [23](lesson-23.md) · [by topic](by-topic.md#adjectives--adverbs) |
 | Closed (schedule) | დაკეტილი | [23](lesson-23.md) · [by topic](by-topic.md#adjectives--adverbs) |
 | Fully closed | დახურული | [23](lesson-23.md) · [by topic](by-topic.md#adjectives--adverbs) |
+| Composition (products) | შიგთავსი | [24](lesson-24.md) · [by topic](by-topic.md#food--fruit--vegetables) |
+| Tell me | მითხარით, მითხარი | [24](lesson-24.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
+| Of course | რა თქმა უნდა | [24](lesson-24.md) · [by topic](by-topic.md#greetings--farewells) |
+| I think | მე ვფიქრობ | [24](lesson-24.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
+| I will take | მე ავიღებ | [24](lesson-24.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
+| Like | მე მომწონს, შენ მოგწონს, მას მოსწონს, ჩვენ მოგვწონს, თქვენ მოგწონთ, მათ მოსწონთ | [24](lesson-24.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
+| Something abstract | რაღაცა | [24](lesson-24.md) · [by topic](by-topic.md#other-grammar--particles) |
+| Of course synonym (not locked) | კიბათონო | [24](lesson-24.md) · [by topic](by-topic.md#greetings--farewells) |
+| Temporarily (not locked) | დროებით | [24](lesson-24.md) · [by topic](by-topic.md#adjectives--adverbs) |
+| I will think (not locked) | მე მოვიფიქრებ | [24](lesson-24.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
