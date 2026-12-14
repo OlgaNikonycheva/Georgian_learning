@@ -43,7 +43,7 @@ Lesson files: [index](index.md). Combined dump: [all lessons](all-lessons.md). K
 | მადლობა | Спасибо | [4](lesson-04.md) |
 | კიბატონო | Да, конечно | [4](lesson-04.md) |
 | რა თქმა უნდა | Конечно | [24](lesson-24.md) |
-| კიბათონო | synonym of რა თქმა უნდა (not locked) | [24](lesson-24.md) |
+| კი ბატონო | synonym of რა თქმა უნდა | [24](lesson-24.md) |
 | მობრძანდით / მოდით | Пройдите — მობრძანდით / მოდით (просто) | [5](lesson-05.md) |
 | მშვიდობისა | Доброе / спокойное | [8](lesson-08.md) |
 | შეხვედრამდე | До встречи | [14](lesson-14.md) |
@@ -582,7 +582,7 @@ Light / dark (**ღია**, **მუქი**) are under [adjectives](#adjective
 | მუქი | Темный | [23](lesson-23.md) |
 | დაკეტილი | Закрыт (расписание) | [23](lesson-23.md) |
 | დახურული | совсем закрыт | [23](lesson-23.md) |
-| დროებით | до скорого / временно (not locked) | [24](lesson-24.md) |
+| დროებით | до скорого / временно | [24](lesson-24.md) |
 
 Teacher rule ([Lesson 11](lesson-11.md)): if a preposition stands before the adjective, the adjective drops its last letter, and the preposition is added to the noun — **დიდ სახლში**.
 
@@ -807,7 +807,8 @@ Phrase with this verb: **სად შემიძლია მოვსინ�
 | მე ავიღებ | Я возьму |
 | მითხარით | Скажите мне |
 | მითხარი | Скажи ты мне |
-| მე მოვიფიქრებ | Я подумаю (not locked) |
+| მე მოვიფიქრებ | Я подумаю / придумаю |
+| ვიფიქრებ | Я подумаю (extra, not from the teacher) |
 
 ### Negation
 
@@ -1017,6 +1018,6 @@ Teacher forms kept as filed. These look off against usual Georgian; do not rewri
 - **ისინი მიდიან** (L21, present come) — usual they-come present is **მოდიან**.
 - **შენ მიდიოდი** (L21, imperfect come) — usual you-were-coming is **მოდიოდი**.
 - **ეხლა** (L23) — usual spelling of «сейчас» is **ახლა**. Teacher listed both.
-- **კიბათონო** (L24) — synonym of **რა თქმა უნდა**, written **კიბათონო**. Usual spelling is **კი ბატონო** (ტ, as in **ბატონი**). Not replaced. Not locked.
-- **დროებით** (L24) glossed «до скорого / временно». The word means «временно» only. «До скорого» as goodbye is **ნახვამდის**. Goodbye gloss not locked.
-- **მე მოვიფიქრებ** (L24) given for «я подумаю». That form usually means «придумаю / come up with». Plain «я подумаю» is **ვიფიქრებ**. Teacher form kept and flagged. **ვიფიქრებ** was not taught here.
+- **კი ბატონო** (L24) — synonym of **რა თქმა უნდა**. Olga locked this spelling (2026-12-14). **კიბათონო** is not kept.
+- **დროებით** (L24) — both «до скорого» and «временно». Usual goodbye is **ნახვამდის**. Flag only; it does not replace **დროებით**.
+- **მე მოვიფიქრებ** (L24) — teacher, «я подумаю / придумаю». **ვიფიქრებ** — usual «я подумаю», extra, not from the teacher. Both kept.

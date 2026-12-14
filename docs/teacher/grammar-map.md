@@ -4,7 +4,7 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 
 | Topic | Keywords | Where |
 | --- | --- | --- |
-| Greetings / farewells | გამარჯობათ, მადლობა, მშვიდობისა, შეხვედრამდე, არამიშავს, არაუშავს, რა თქმა უნდა | [by topic](by-topic.md#greetings--farewells) · [4](lesson-04.md) · [8](lesson-08.md) · [14](lesson-14.md) · [16](lesson-16.md) · [24](lesson-24.md) |
+| Greetings / farewells | გამარჯობათ, მადლობა, მშვიდობისა, შეხვედრამდე, არამიშავს, არაუშავს, რა თქმა უნდა, კი ბატონო | [by topic](by-topic.md#greetings--farewells) · [4](lesson-04.md) · [8](lesson-08.md) · [14](lesson-14.md) · [16](lesson-16.md) · [24](lesson-24.md) |
 | Family / people | დედა მამა ოჯახი გოგო ბიჭი, ბავშვი, შვილი, სტუმარი, მშობელი, სამშობლო | [by topic](by-topic.md#family--people) · [1](lesson-01.md) · [22](lesson-22.md) |
 | Family / guests | ბავშვი, შვილი, ვაჟიშვილი, ვაჟი, ქალიშვილი, ქალი, ქმარი, ცოლი, მეუღლე, კაცი, სტუმარი, სტუმრები, სტუმრად, ქალბატონი, ბატონი, მშობელი, მშობლები, სამშობლო | [22](lesson-22.md) · [by topic](by-topic.md#family--people) |
 | ID / form | მისამართი, სახელი, გვარი, თარიღი, დაბადების თარიღი | [by topic](by-topic.md#id--form) · [16](lesson-16.md) |
@@ -26,7 +26,7 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Weather / temperature | ამინდი, ცივა, თბილა, ცხელა, გრილა | [by topic](by-topic.md#weather--temperature) · [13](lesson-13.md) |
 | Weather with -თან | ძმასთან არის ცივა, დედასთან არის თბილა | [by topic](by-topic.md#weather--temperature) · [13](lesson-13.md) |
 | Colours | ფერი, ცისფერი, ვარდისფერი, ღია, მუქი | [by topic](by-topic.md#colours) · [3](lesson-03.md) · light/dark [23](lesson-23.md) |
-| Adjectives / adverbs | კარგი კარგად, დიდ სახლში, გრძელი, მზად, ღია, მუქი, დაკეტილი, დახურული | [by topic](by-topic.md#adjectives--adverbs) · [3](lesson-03.md) · [11](lesson-11.md) · [16](lesson-16.md) · [23](lesson-23.md) |
+| Adjectives / adverbs | კარგი კარგად, დიდ სახლში, გრძელი, მზად, ღია, მუქი, დაკეტილი, დახურული, დროებით | [by topic](by-topic.md#adjectives--adverbs) · [3](lesson-03.md) · [11](lesson-11.md) · [16](lesson-16.md) · [23](lesson-23.md) · [24](lesson-24.md) |
 | Numbers / ordinals | პირველი, მეორე … მეცხრამეტე, ორმოცდამეორე, ოცდამეათე, ათასი | [by topic](by-topic.md#numbers--ordinals) · [20](lesson-20.md) |
 | Pronouns | მე შენ ის ჩვენ თქვენ ისინი | [by topic](by-topic.md#pronouns--possessives) · [1](lesson-01.md) |
 | Possessives / whose | ჩემი შენი მისი ვისი | [by topic](by-topic.md#pronouns--possessives) · [3](lesson-03.md) · [13](lesson-13.md) · [15](lesson-15.md) |
@@ -114,6 +114,6 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | I will take | მე ავიღებ | [24](lesson-24.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
 | Like | მე მომწონს, შენ მოგწონს, მას მოსწონს, ჩვენ მოგვწონს, თქვენ მოგწონთ, მათ მოსწონთ | [24](lesson-24.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
 | Something abstract | რაღაცა | [24](lesson-24.md) · [by topic](by-topic.md#other-grammar--particles) |
-| Of course synonym (not locked) | კიბათონო | [24](lesson-24.md) · [by topic](by-topic.md#greetings--farewells) |
-| Temporarily (not locked) | დროებით | [24](lesson-24.md) · [by topic](by-topic.md#adjectives--adverbs) |
-| I will think (not locked) | მე მოვიფიქრებ | [24](lesson-24.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
+| Of course synonym | კი ბატონო | [24](lesson-24.md) · [by topic](by-topic.md#greetings--farewells) |
+| Temporarily | დროებით | [24](lesson-24.md) · [by topic](by-topic.md#adjectives--adverbs) |
+| I will think | მე მოვიფიქრებ, ვიფიქრებ | [24](lesson-24.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
