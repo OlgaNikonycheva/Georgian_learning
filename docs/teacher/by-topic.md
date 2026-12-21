@@ -1,6 +1,6 @@
 # Teacher material by topic
 
-Union of filed lessons 1–24. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
+Union of filed lessons 1–25. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
 
 Lesson files: [index](index.md). Combined dump: [all lessons](all-lessons.md). Keyword index: [grammar map](grammar-map.md).
 
@@ -88,6 +88,7 @@ Also in the Lesson 4 market dialogue: **გისმენთ** (Могу пом
 | მშობელი | Родитель | [22](lesson-22.md) |
 | მშობლები | Родители | [22](lesson-22.md) |
 | სამშობლო | Родина | [22](lesson-22.md) |
+| მასწავლებელი | Учитель | [25](lesson-25.md) |
 
 **სტუმრები** and **მშობლები** are plurals. The teacher’s ! on those two words marks plural.
 
@@ -420,7 +421,7 @@ From [Lesson 19](lesson-19.md). Fridge **მაცივარი** stays under 
 
 ## Time of day
 
-From [Lesson 8](lesson-08.md), plus **დღე** from [Lesson 2](lesson-02.md). Time words from [Lesson 16](lesson-16.md) stay here (**როდის**, **დრო**, **მალე**, **ხანი**, **ახლოს** / **შორს**). Now **ეხლა** / **ახლა** from [Lesson 23](lesson-23.md) stays here. Seasons and months stay under [days of the week / calendar](#days-of-the-week--calendar).
+From [Lesson 8](lesson-08.md), plus **დღე** from [Lesson 2](lesson-02.md). Time words from [Lesson 16](lesson-16.md) stay here (**როდის**, **დრო**, **მალე**, **ხანი**, **ახლოს** / **შორს**). Now **ეხლა** / **ახლა** from [Lesson 23](lesson-23.md) stays here. Adverbial times, hour words, and the clock readings from [Lesson 25](lesson-25.md) stay here. Only the hours the teacher wrote. Seasons and months stay under [days of the week / calendar](#days-of-the-week--calendar).
 
 | Georgian | Teacher gloss | Lesson |
 | --- | --- | --- |
@@ -439,6 +440,37 @@ From [Lesson 8](lesson-08.md), plus **დღე** from [Lesson 2](lesson-02.md).
 | ხანი | Период | [16](lesson-16.md) |
 | რამდენ ხანში | Через сколько | [16](lesson-16.md) |
 | ეხლა / ახლა | Сейчас | [23](lesson-23.md) |
+| დილით | Утром | [25](lesson-25.md) |
+| შუადღეს | В обед (время суток) | [25](lesson-25.md) |
+| საღამოს | Вечером | [25](lesson-25.md) |
+| ღამით | Ночью | [25](lesson-25.md) |
+| ადრე | Рано | [25](lesson-25.md) |
+| გვიან | Поздно | [25](lesson-25.md) |
+| საათი | Час | [25](lesson-25.md) |
+| წუთი | Минута | [25](lesson-25.md) |
+| წამი | Секунда | [25](lesson-25.md) |
+
+### Clock ([Lesson 25](lesson-25.md))
+
+Only the readings and endings the teacher wrote. No other hours.
+
+| Georgian | Teacher gloss | Lesson |
+| --- | --- | --- |
+| ორის ნახევარია | Половина второго | [25](lesson-25.md) |
+| ორის ხუთი წუთია | 5 минут 2-ого | [25](lesson-25.md) |
+| სამის ათი წუთი აკლია | Без 10 минут три | [25](lesson-25.md) |
+| ორის ნახევარზე | В половине 2-ого | [25](lesson-25.md) |
+| ოთხის ათ წუთზე | В 03:10 | [25](lesson-25.md) |
+| ხუთის თხუთმეტი წუთი რომ დააკლდება | В 04:45 | [25](lesson-25.md) |
+| **-ში** | Через (в часах) | [25](lesson-25.md) |
+| ორ საათში | Через два часа | [25](lesson-25.md) |
+| ერთ საათში | Через час | [25](lesson-25.md) |
+| რომელ საათზე? | В котором часу? | [25](lesson-25.md) |
+| ორ საათზე | В два часа | [25](lesson-25.md) |
+| რომელი საათია? | Который час? | [25](lesson-25.md) |
+| რომელი საათი არის? | Который час? | [25](lesson-25.md) |
+| პირველი საათია | Час/первый час (13:00 / 01:00) | [25](lesson-25.md) |
+| ორი საათია | Два часа | [25](lesson-25.md) |
 
 ---
 
@@ -680,6 +712,8 @@ Have-constructions use **მას** / **მათ** ([Lesson 6](lesson-06.md)),
 | **-თან / -სთან** | с / к / у / около / возле | [13](lesson-13.md) |
 | **ამ** | preposition + «это» (**ამ წელს**, **ამ სახლში**) | [16](lesson-16.md) |
 | **იმ** | preposition + «тот» (**იმ სახლში**) | [16](lesson-16.md) |
+| **-ში** on an hour | через (в часах): **ორ საათში**, **ერთ საათში** | [25](lesson-25.md) |
+| **-ზე** on an hour | в котором часу: **რომელ საათზე?**, **ორ საათზე** | [25](lesson-25.md) |
 
 **-თან / -სთან** ([Lesson 13](lesson-13.md)): vowel-final noun + **სთან** (**მანქანასთან**); if the vowel is **ი**, drop **ი** then **თან** (**სახლთან**, **შენთან**); consonant-final + **თან**. With weather words, Olga (2026-11-05): **ძმასთან არის ცივა** / **დედასთან არის თბილა** — **არის** is required.
 
@@ -810,6 +844,15 @@ Phrase with this verb: **სად შემიძლია მოვსინ�
 | მე მოვიფიქრებ | Я подумаю / придумаю |
 | ვიფიქრებ | Я подумаю (extra, not from the teacher) |
 
+### Not enough ([Lesson 25](lesson-25.md))
+
+Only these two. No other persons.
+
+| Georgian | Teacher gloss |
+| --- | --- |
+| მას აკლია | Не хватает (у него не хватает) |
+| რომ დააკლდება | Что не будет хватать |
+
 ### Negation
 
 **არ** + verb ([Lesson 4](lesson-04.md)).
@@ -906,7 +949,7 @@ Imperfect / ongoing past and completed past as the teacher sent them. Walk: impe
 
 ### Come / leave ([Lesson 21](lesson-21.md))
 
-Nouns: **სიარული** — Ходить/ездить. **წასვლა** — Пойти/поехать. Apartment **ბინა** stays under [home / objects](#home--objects).
+Nouns: **სიარული** — Ходить/ездить. **წასვლა** — Пойти/поехать. **მოსვლა** — Прийти/приехать ([Lesson 25](lesson-25.md)). Apartment **ბინა** stays under [home / objects](#home--objects). No new come/leave persons.
 
 #### Come — present (Я прихожу/приезжаю)
 
@@ -984,6 +1027,7 @@ Full dialogue: [Lesson 4](lesson-04.md).
 | ვისი? | Чей? Чья? Чьё? Чьи? | [13](lesson-13.md) · [15](lesson-15.md) |
 | სხვა | Другое | [15](lesson-15.md) |
 | რაღაცა | Что-то (не конкретное / абстрактное) | [24](lesson-24.md) |
+| რომელი | Который | [25](lesson-25.md) |
 
 ---
 
@@ -1021,3 +1065,6 @@ Teacher forms kept as filed. These look off against usual Georgian; do not rewri
 - **კი ბატონო** (L24) — synonym of **რა თქმა უნდა**. Olga locked this spelling (2026-12-14). **კიბათონო** is not kept.
 - **დროებით** (L24) — both «до скорого» and «временно». Usual goodbye is **ნახვამდის**. Flag only; it does not replace **დროებით**.
 - **მე მოვიფიქრებ** (L24) — teacher, «я подумаю / придумаю». **ვიფიქრებ** — usual «я подумаю», extra, not from the teacher. Both kept.
+- **შუადღეს** (L25) — «в обед (время суток)». Olga locked this 2026-12-21. **შუა დღეს** is not kept. L8 **შუა დღე** stays as filed.
+- **მასწავლებელი** (L25) — «учитель». Olga locked this 2026-12-21. **(მას)** is dropped.
+- **ოთხის ათ წუთზე** (L25) — teacher, «в 03:10». Olga locked this 2026-12-21. **ოთხის ათი წუთზე** does not replace it.

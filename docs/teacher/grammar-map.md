@@ -1,11 +1,11 @@
 # Grammar and vocab map
 
-Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–24](all-lessons.md).
+Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–25](all-lessons.md).
 
 | Topic | Keywords | Where |
 | --- | --- | --- |
 | Greetings / farewells | გამარჯობათ, მადლობა, მშვიდობისა, შეხვედრამდე, არამიშავს, არაუშავს, რა თქმა უნდა, კი ბატონო | [by topic](by-topic.md#greetings--farewells) · [4](lesson-04.md) · [8](lesson-08.md) · [14](lesson-14.md) · [16](lesson-16.md) · [24](lesson-24.md) |
-| Family / people | დედა მამა ოჯახი გოგო ბიჭი, ბავშვი, შვილი, სტუმარი, მშობელი, სამშობლო | [by topic](by-topic.md#family--people) · [1](lesson-01.md) · [22](lesson-22.md) |
+| Family / people | დედა მამა ოჯახი გოგო ბიჭი, ბავშვი, შვილი, სტუმარი, მშობელი, სამშობლო, მასწავლებელი | [by topic](by-topic.md#family--people) · [1](lesson-01.md) · [22](lesson-22.md) · [25](lesson-25.md) |
 | Family / guests | ბავშვი, შვილი, ვაჟიშვილი, ვაჟი, ქალიშვილი, ქალი, ქმარი, ცოლი, მეუღლე, კაცი, სტუმარი, სტუმრები, სტუმრად, ქალბატონი, ბატონი, მშობელი, მშობლები, სამშობლო | [22](lesson-22.md) · [by topic](by-topic.md#family--people) |
 | ID / form | მისამართი, სახელი, გვარი, თარიღი, დაბადების თარიღი | [by topic](by-topic.md#id--form) · [16](lesson-16.md) |
 | Animals | ძაღლი კატა თხა ცხოველი | [by topic](by-topic.md#animals) · [7](lesson-07.md) |
@@ -19,7 +19,7 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Places / work | კაფე კინო თეატრი ბაზარი სამსახური, ცენტრი, სავაჭრო ცენტრი, გაკვეთილი | [by topic](by-topic.md#places--work) · [2](lesson-02.md) · [17](lesson-17.md) · [23](lesson-23.md) |
 | Transport | მანქანა ავტობუსი მარშრუტკა ველოსიპედი, მეტრო | [by topic](by-topic.md#transport) · [1](lesson-01.md) · [2](lesson-02.md) · [8](lesson-08.md) · [18](lesson-18.md) |
 | Home / objects | მაგიდა სკამი კარადა მაცივარი, ბინა | [by topic](by-topic.md#home--objects) · [1](lesson-01.md) · [10](lesson-10.md) · [13](lesson-13.md) · [21](lesson-21.md) |
-| Time of day | დილა საღამო შუა დღე ღამე, როდის, დრო, მალე, ხანი, ახლოს, შორს, ეხლა, ახლა | [by topic](by-topic.md#time-of-day) · [8](lesson-08.md) · [16](lesson-16.md) · [23](lesson-23.md) |
+| Time of day | დილა საღამო შუა დღე ღამე, როდის, დრო, მალე, ხანი, ახლოს, შორს, ეხლა, ახლა, დილით, შუადღეს, საღამოს, ღამით, საათი | [by topic](by-topic.md#time-of-day) · [8](lesson-08.md) · [16](lesson-16.md) · [23](lesson-23.md) · [25](lesson-25.md) |
 | Days of the week | ორშაბათს, -მდე, დღეს ხვალ, ყოველ დღე | [by topic](by-topic.md#days-of-the-week--calendar) · [2](lesson-02.md) · [17](lesson-17.md) |
 | Seasons / months | წელიწადი, წელი, თვე, ზამთარი, იანვარი, დეკემბერი | [by topic](by-topic.md#days-of-the-week--calendar) · [16](lesson-16.md) |
 | Months in | იანვარს, მარტს, ივლისს (not -ში) | [16](lesson-16.md) · [by topic](by-topic.md#days-of-the-week--calendar) |
@@ -96,7 +96,7 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Replies (affairs / no problem) | არამიშავს, არაუშავს | [16](lesson-16.md) · [by topic](by-topic.md#greetings--farewells) |
 | ID / form words | მისამართი, სახელი, გვარი, თარიღი | [16](lesson-16.md) · [by topic](by-topic.md#id--form) |
 | Year / seasons / months | წელიწადი, წელი, წელს, თვე, ზამთარი, იანვარი, იანვარს | [16](lesson-16.md) · [by topic](by-topic.md#days-of-the-week--calendar) |
-| Time words | როდის, დრო, მალე, ხანი, რამდენ ხანში, ახლოს, შორს, ეხლა, ახლა | [16](lesson-16.md) · [23](lesson-23.md) · [by topic](by-topic.md#time-of-day) |
+| Time words | როდის, დრო, მალე, ხანი, რამდენ ხანში, ახლოს, შორს, ეხლა, ახლა, საათი, დილით, შუადღეს | [16](lesson-16.md) · [23](lesson-23.md) · [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
 | Ready | მზად | [16](lesson-16.md) · [by topic](by-topic.md#adjectives--adverbs) |
 | Every (day) | ყოველ, ყოველ დღე | [17](lesson-17.md) · [by topic](by-topic.md#days-of-the-week--calendar) |
 | Centre | ცენტრი, სავაჭრო ცენტრი | [17](lesson-17.md) · [by topic](by-topic.md#places--work) |
@@ -117,3 +117,18 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Of course synonym | კი ბატონო | [24](lesson-24.md) · [by topic](by-topic.md#greetings--farewells) |
 | Temporarily | დროებით | [24](lesson-24.md) · [by topic](by-topic.md#adjectives--adverbs) |
 | I will think | მე მოვიფიქრებ, ვიფიქრებ | [24](lesson-24.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
+| Come (noun) | მოსვლა | [25](lesson-25.md) · [by topic](by-topic.md#verbs-motion-go--walk--enter--exit) |
+| Morning (adverbial) | დილით | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
+| Midday | შუადღეს | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
+| Evening (adverbial) | საღამოს | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
+| Night (adverbial) | ღამით | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
+| Teacher | მასწავლებელი | [25](lesson-25.md) · [by topic](by-topic.md#family--people) |
+| Early | ადრე | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
+| Late | გვიან | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
+| Hour / minute / second | საათი, წუთი, წამი | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
+| Which | რომელი | [25](lesson-25.md) · [by topic](by-topic.md#other-grammar--particles) |
+| Which hour | რომელი საათია?, რომელი საათი არის?, პირველი საათია, ორი საათია | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
+| Clock readings | ორის ნახევარია, ორის ხუთი წუთია, სამის ათი წუთი აკლია, ორის ნახევარზე, ოთხის ათ წუთზე, ხუთის თხუთმეტი წუთი რომ დააკლდება | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
+| In an hour | -ში, ორ საათში, ერთ საათში | [25](lesson-25.md) · [by topic](by-topic.md#prepositions--postpositions) |
+| At what hour | რომელ საათზე?, ორ საათზე | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
+| Not enough | მას აკლია, რომ დააკლდება | [25](lesson-25.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
