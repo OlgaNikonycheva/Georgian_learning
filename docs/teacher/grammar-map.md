@@ -1,22 +1,22 @@
 # Grammar and vocab map
 
-Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–25](all-lessons.md).
+Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–26](all-lessons.md).
 
 | Topic | Keywords | Where |
 | --- | --- | --- |
 | Greetings / farewells | გამარჯობათ, მადლობა, მშვიდობისა, შეხვედრამდე, არამიშავს, არაუშავს, რა თქმა უნდა, კი ბატონო | [by topic](by-topic.md#greetings--farewells) · [4](lesson-04.md) · [8](lesson-08.md) · [14](lesson-14.md) · [16](lesson-16.md) · [24](lesson-24.md) |
-| Family / people | დედა მამა ოჯახი გოგო ბიჭი, ბავშვი, შვილი, სტუმარი, მშობელი, სამშობლო, მასწავლებელი | [by topic](by-topic.md#family--people) · [1](lesson-01.md) · [22](lesson-22.md) · [25](lesson-25.md) |
+| Family / people | დედა მამა ოჯახი გოგო ბიჭი, ბავშვი, შვილი, სტუმარი, მშობელი, სამშობლო, მასწავლებელი, ექიმი | [by topic](by-topic.md#family--people) · [1](lesson-01.md) · [22](lesson-22.md) · [25](lesson-25.md) · [26](lesson-26.md) |
 | Family / guests | ბავშვი, შვილი, ვაჟიშვილი, ვაჟი, ქალიშვილი, ქალი, ქმარი, ცოლი, მეუღლე, კაცი, სტუმარი, სტუმრები, სტუმრად, ქალბატონი, ბატონი, მშობელი, მშობლები, სამშობლო | [22](lesson-22.md) · [by topic](by-topic.md#family--people) |
 | ID / form | მისამართი, სახელი, გვარი, თარიღი, დაბადების თარიღი | [by topic](by-topic.md#id--form) · [16](lesson-16.md) |
 | Animals | ძაღლი კატა თხა ცხოველი | [by topic](by-topic.md#animals) · [7](lesson-07.md) |
 | Clothes / body | კაბა კურტუკი ხელი | [by topic](by-topic.md#clothes--body) · [9](lesson-09.md) |
-| Shopping / clothes phrases | მოვსინჯო, გიხდება, ფასდაკლება, ესეთი/ასეთი | [by topic](by-topic.md#shopping--clothes-phrases) · [13](lesson-13.md) · [15](lesson-15.md) |
-| Food / fruit / veg / dairy | ფორთოხალი ნიორი რძე ყველი ნაყინი კონა, ქაცვი, შიგთავსი | [by topic](by-topic.md#food--fruit--vegetables) · [1](lesson-01.md) · [3](lesson-03.md) · [6](lesson-06.md) · [14](lesson-14.md) · [15](lesson-15.md) · [19](lesson-19.md) · [24](lesson-24.md) |
+| Shopping / clothes phrases | მოვსინჯო, გიხდება, ფასდაკლება, ესეთი/ასეთი, სინჯავს, მოუხდა | [by topic](by-topic.md#shopping--clothes-phrases) · [13](lesson-13.md) · [15](lesson-15.md) · [26](lesson-26.md) |
+| Food / fruit / veg / dairy | ფორთოხალი ნიორი რძე ყველი ნაყინი კონა, ქაცვი, შიგთავსი, კენკრა | [by topic](by-topic.md#food--fruit--vegetables) · [1](lesson-01.md) · [3](lesson-03.md) · [6](lesson-06.md) · [14](lesson-14.md) · [15](lesson-15.md) · [19](lesson-19.md) · [24](lesson-24.md) · [26](lesson-26.md) |
 | Dishes / tableware | ჭურჭელი თეფში ჭიქა კოვზი დანა ჩანგალი ქვაბი ტაფა | [by topic](by-topic.md#dishes--tableware) · [14](lesson-14.md) |
 | Kitchen | ღუმელი, გაზქურა, მიკროტალღური, ნიჟარა, ფქვილი, ჭურჭლის სარეცხი მანქანა | [by topic](by-topic.md#kitchen) · [19](lesson-19.md) |
 | Bathroom / hygiene | შამპუნი, საპონი, კბილის ჯაგრისი, სარკე, თმის საშრობი | [by topic](by-topic.md#bathroom--hygiene) · [19](lesson-19.md) |
 | Laundry | რეცხვა, სარეცხი მანქანა, რეცხვის ბალზამი | [by topic](by-topic.md#laundry) · [19](lesson-19.md) |
-| Places / work | კაფე კინო თეატრი ბაზარი სამსახური, ცენტრი, სავაჭრო ცენტრი, გაკვეთილი | [by topic](by-topic.md#places--work) · [2](lesson-02.md) · [17](lesson-17.md) · [23](lesson-23.md) |
+| Places / work | კაფე კინო თეატრი ბაზარი სამსახური, ცენტრი, სავაჭრო ცენტრი, გაკვეთილი, ზღვა | [by topic](by-topic.md#places--work) · [2](lesson-02.md) · [17](lesson-17.md) · [23](lesson-23.md) · [26](lesson-26.md) |
 | Transport | მანქანა ავტობუსი მარშრუტკა ველოსიპედი, მეტრო | [by topic](by-topic.md#transport) · [1](lesson-01.md) · [2](lesson-02.md) · [8](lesson-08.md) · [18](lesson-18.md) |
 | Home / objects | მაგიდა სკამი კარადა მაცივარი, ბინა | [by topic](by-topic.md#home--objects) · [1](lesson-01.md) · [10](lesson-10.md) · [13](lesson-13.md) · [21](lesson-21.md) |
 | Time of day | დილა საღამო შუა დღე ღამე, როდის, დრო, მალე, ხანი, ახლოს, შორს, ეხლა, ახლა, დილით, შუადღეს, საღამოს, ღამით, საათი | [by topic](by-topic.md#time-of-day) · [8](lesson-08.md) · [16](lesson-16.md) · [23](lesson-23.md) · [25](lesson-25.md) |
@@ -132,3 +132,10 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | In an hour | -ში, ორ საათში, ერთ საათში | [25](lesson-25.md) · [by topic](by-topic.md#prepositions--postpositions) |
 | At what hour | რომელ საათზე?, ორ საათზე | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
 | Not enough | მას აკლია, რომ დააკლდება | [25](lesson-25.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
+| Doctor | ექიმი | [26](lesson-26.md) · [by topic](by-topic.md#family--people) |
+| Sea | ზღვა | [26](lesson-26.md) · [by topic](by-topic.md#places--work) |
+| Brought me | მომიტანეს | [26](lesson-26.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
+| Tries on | ის სინჯავს | [26](lesson-26.md) · [by topic](by-topic.md#shopping--clothes-phrases) |
+| Suited him | მას მოუხდა | [26](lesson-26.md) · [by topic](by-topic.md#shopping--clothes-phrases) |
+| Made of | ეს რისგან არის, რისაა | [26](lesson-26.md) · [by topic](by-topic.md#other-grammar--particles) |
+| From berries | ეს კენკრისგან არის, ეს კენკრისაა | [26](lesson-26.md) · [by topic](by-topic.md#other-grammar--particles) |

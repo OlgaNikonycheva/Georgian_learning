@@ -1,6 +1,6 @@
 # Teacher material by topic
 
-Union of filed lessons 1–25. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
+Union of filed lessons 1–26. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
 
 Lesson files: [index](index.md). Combined dump: [all lessons](all-lessons.md). Keyword index: [grammar map](grammar-map.md).
 
@@ -89,6 +89,7 @@ Also in the Lesson 4 market dialogue: **გისმენთ** (Могу пом
 | მშობლები | Родители | [22](lesson-22.md) |
 | სამშობლო | Родина | [22](lesson-22.md) |
 | მასწავლებელი | Учитель | [25](lesson-25.md) |
+| ექიმი | Врач | [26](lesson-26.md) |
 
 **სტუმრები** and **მშობლები** are plurals. The teacher’s ! on those two words marks plural.
 
@@ -214,7 +215,7 @@ All from [Lesson 9](lesson-09.md). Teacher listed **კურტუკი** / **
 
 ## Shopping / clothes phrases
 
-Try-on, fit, price from [Lesson 15](lesson-15.md). Garment nouns stay under [clothes / body](#clothes--body) (Lesson 9). **ასეთი** first in L13; L15 listed **ესეთი/ასეთი** for «Такое» — one row, both lessons.
+Try-on, fit, price from [Lesson 15](lesson-15.md). [Lesson 26](lesson-26.md) adds **ის სინჯავს** and **მას მოუხდა** only. Garment nouns stay under [clothes / body](#clothes--body) (Lesson 9). **ასეთი** first in L13; L15 listed **ესეთი/ასეთი** for «Такое» — one row, both lessons.
 
 | Georgian | Teacher gloss | Lesson |
 | --- | --- | --- |
@@ -232,6 +233,8 @@ Try-on, fit, price from [Lesson 15](lesson-15.md). Garment nouns stay under [clo
 | ფასი | Цена | [15](lesson-15.md) |
 | ზუსტი | Точный | [15](lesson-15.md) |
 | ზუსტად | Точно | [15](lesson-15.md) |
+| ის სინჯავს | Он / она примеряет | [26](lesson-26.md) |
+| მას მოუხდა | Ему подошло | [26](lesson-26.md) |
 
 Market pay phrases stay under [market / payment](#market--payment).
 
@@ -286,6 +289,8 @@ Market pay phrases stay under [market / payment](#market--payment).
 | ზეთი | Растительное масло | [15](lesson-15.md) |
 | ქაცვი | sea buckthorn | [19](lesson-19.md) |
 
+[Lesson 26](lesson-26.md) **კენკრისგან** is the genitive of filed **კენკრა**, not a new lemma. The made-of phrases stay under [other grammar / particles](#other-grammar--particles).
+
 ---
 
 ## Dishes / tableware
@@ -323,6 +328,7 @@ From [Lesson 14](lesson-14.md). Fridge **მაცივარი** is under [ho
 | ცენტრი | центр | [17](lesson-17.md) |
 | სავაჭრო ცენტრი | торговый центр | [17](lesson-17.md) |
 | გაკვეთილი | Урок | [23](lesson-23.md) |
+| ზღვა | Море | [26](lesson-26.md) |
 
 ---
 
@@ -853,6 +859,14 @@ Only these two. No other persons.
 | მას აკლია | Не хватает (у него не хватает) |
 | რომ დააკლდება | Что не будет хватать |
 
+### Brought me ([Lesson 26](lesson-26.md))
+
+Only this form. No other persons.
+
+| Georgian | Teacher gloss |
+| --- | --- |
+| მომიტანეს | Принесли мне |
+
 ### Negation
 
 **არ** + verb ([Lesson 4](lesson-04.md)).
@@ -1028,6 +1042,8 @@ Full dialogue: [Lesson 4](lesson-04.md).
 | სხვა | Другое | [15](lesson-15.md) |
 | რაღაცა | Что-то (не конкретное / абстрактное) | [24](lesson-24.md) |
 | რომელი | Который | [25](lesson-25.md) |
+| ეს რისგან არის/რისაა | Это из чего | [26](lesson-26.md) |
+| ეს კენკრისგან არის/ეს კენკრისაა | Это из ягод | [26](lesson-26.md) |
 
 ---
 
@@ -1068,3 +1084,4 @@ Teacher forms kept as filed. These look off against usual Georgian; do not rewri
 - **შუადღეს** (L25) — «в обед (время суток)». Olga locked this 2026-12-21. **შუა დღეს** is not kept. L8 **შუა დღე** stays as filed.
 - **მასწავლებელი** (L25) — «учитель». Olga locked this 2026-12-21. **(მას)** is dropped.
 - **ოთხის ათ წუთზე** (L25) — teacher, «в 03:10». Olga locked this 2026-12-21. **ოთხის ათი წუთზე** does not replace it.
+- **ის სინჯავს** (L26) — teacher, «он / она примеряет». Usual try-on is **ირგებს** / **მოირგო**. L15 already kept **მოვსინჯო** for «примерить». Unlocked. Olga has not chosen yet. Do not replace the teacher form.
