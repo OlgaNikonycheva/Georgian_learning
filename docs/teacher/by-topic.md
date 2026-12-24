@@ -1,6 +1,6 @@
 # Teacher material by topic
 
-Union of filed lessons 1–26. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
+Union of filed lessons 1–27. Teacher notes stay the source of truth. Words stay with the lesson number where the teacher introduced them, even when a later lesson belongs to the same topic. Duplicates merged. Unglossed items are stored as sent.
 
 Lesson files: [index](index.md). Combined dump: [all lessons](all-lessons.md). Keyword index: [grammar map](grammar-map.md).
 
@@ -288,8 +288,16 @@ Market pay phrases stay under [market / payment](#market--payment).
 | ნაღები | Сливки | [15](lesson-15.md) |
 | ზეთი | Растительное масло | [15](lesson-15.md) |
 | ქაცვი | sea buckthorn | [19](lesson-19.md) |
+| დესერტი | Десерт | [27](lesson-27.md) |
+| ტორტი | Торт | [27](lesson-27.md) |
+| ნამცხვარი | Пирожное | [27](lesson-27.md) |
+| ფუნთუშა | Булочка | [27](lesson-27.md) |
+| ღვეზელი | Пирожок/пирог | [27](lesson-27.md) |
+| პიცა | Пицца | [27](lesson-27.md) |
 
 [Lesson 26](lesson-26.md) **კენკრისგან** is the genitive of filed **კენკრა**, not a new lemma. The made-of phrases stay under [other grammar / particles](#other-grammar--particles).
+
+[Lesson 27](lesson-27.md) **ალუბლის** is the genitive used as «вишневый». It stays under [adjectives / adverbs](#adjectives--adverbs). The noun is not filed.
 
 ---
 
@@ -422,6 +430,7 @@ From [Lesson 19](lesson-19.md). Fridge **მაცივარი** stays under 
 | მარშრუტკა | Маршрутка | [2](lesson-02.md) |
 | ველოსიპედი | Велосипед | [8](lesson-08.md) |
 | მეტრო | *(no gloss given)* | [18](lesson-18.md) |
+| მატარებელი | Поезд | [27](lesson-27.md) |
 
 ---
 
@@ -621,8 +630,11 @@ Light / dark (**ღია**, **მუქი**) are under [adjectives](#adjective
 | დაკეტილი | Закрыт (расписание) | [23](lesson-23.md) |
 | დახურული | совсем закрыт | [23](lesson-23.md) |
 | დროებით | до скорого / временно | [24](lesson-24.md) |
+| ალუბლის | Вишневый | [27](lesson-27.md) |
 
 Teacher rule ([Lesson 11](lesson-11.md)): if a preposition stands before the adjective, the adjective drops its last letter, and the preposition is added to the noun — **დიდ სახლში**.
+
+[Lesson 27](lesson-27.md) **ალუბლის** is the genitive used as «вишневый». The noun is not filed.
 
 ---
 
@@ -712,6 +724,7 @@ Have-constructions use **მას** / **მათ** ([Lesson 6](lesson-06.md)),
 | **ქვემოთ / ქვევით** | Вниз | [8](lesson-08.md) |
 | **შიგნით** | Внутрь / внутри | [8](lesson-08.md) |
 | **გარეთ** | Снаружи | [8](lesson-08.md) |
+| **უკან** | Назад | [27](lesson-27.md) |
 | adjective drops last letter; ending on the noun | **დიდ სახლში** | [11](lesson-11.md) |
 | **-თვის** / **სთვის** | для (**დედასთვის**) | [12](lesson-12.md) |
 | **ჩემთვის** … **მათთვის** | Для меня … Для них (drop last **ი** of the possessive) | [12](lesson-12.md) |
@@ -1044,6 +1057,7 @@ Full dialogue: [Lesson 4](lesson-04.md).
 | რომელი | Который | [25](lesson-25.md) |
 | ეს რისგან არის/რისაა | Это из чего | [26](lesson-26.md) |
 | ეს კენკრისგან არის/ეს კენკრისაა | Это из ягод | [26](lesson-26.md) |
+| ხომ | Ли | [27](lesson-27.md) |
 
 ---
 

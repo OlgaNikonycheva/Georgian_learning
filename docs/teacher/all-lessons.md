@@ -1,6 +1,6 @@
-# All teacher lessons (1–26)
+# All teacher lessons (1–27)
 
-Dump of filed notes as of 2026-12-21. Source: Olga’s teacher. One file per lesson lives beside this dump. Topic regroup: [by topic](by-topic.md).
+Dump of filed notes as of 2026-12-24. Source: Olga’s teacher. One file per lesson lives beside this dump. Topic regroup: [by topic](by-topic.md).
 
 Topic index: [grammar map](grammar-map.md).
 
@@ -30,6 +30,7 @@ Topic index: [grammar map](grammar-map.md).
 - [Lesson 24](#lesson-24)
 - [Lesson 25](#lesson-25)
 - [Lesson 26](#lesson-26)
+- [Lesson 27](#lesson-27)
 
 ---
 
@@ -1766,4 +1767,29 @@ Both forms kept. **კენკრისგან** is the genitive of [Lesson 3
 Teacher form kept. Olga has not chosen yet.
 
 - **ის სინჯავს** — teacher, «он / она примеряет». Usual try-on is **ირგებს** / **მოირგო**. [Lesson 15](lesson-15.md) already kept **მოვსინჯო** for «примерить». This form is unlocked. It does not replace the teacher form.
+
+---
+
+# Lesson 27
+
+Source: Olga’s teacher. Filed 2026-12-24. Stored as sent.
+
+Teacher listed train, the question particle «ли», back, dessert, cake, pastry, bun, pie, cherry as «вишневый», and pizza. Stored as sent. **მეტრო** is [Lesson 18](lesson-18.md). **ალუბლის** is the genitive used as «вишневый». The noun is not filed. No other forms are filled in.
+
+## Vocabulary
+
+| Georgian | Teacher gloss |
+| --- | --- |
+| მატარებელი | Поезд |
+| ხომ | Ли |
+| უკან | Назад |
+| დესერტი | Десерт |
+| ტორტი | Торт |
+| ნამცხვარი | Пирожное |
+| ფუნთუშა | Булочка |
+| ღვეზელი | Пирожок/пирог |
+| ალუბლის | Вишневый |
+| პიცა | Пицца |
+
+**ალუბლის** is the genitive used as «вишневый». The noun is not filed.
 

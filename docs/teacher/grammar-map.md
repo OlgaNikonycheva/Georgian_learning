@@ -1,6 +1,6 @@
 # Grammar and vocab map
 
-Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–26](all-lessons.md).
+Quick index. Search this table, then open the [topic lists](by-topic.md) or the lesson. Combined dump: [all lessons 1–27](all-lessons.md).
 
 | Topic | Keywords | Where |
 | --- | --- | --- |
@@ -11,13 +11,13 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Animals | ძაღლი კატა თხა ცხოველი | [by topic](by-topic.md#animals) · [7](lesson-07.md) |
 | Clothes / body | კაბა კურტუკი ხელი | [by topic](by-topic.md#clothes--body) · [9](lesson-09.md) |
 | Shopping / clothes phrases | მოვსინჯო, გიხდება, ფასდაკლება, ესეთი/ასეთი, სინჯავს, მოუხდა | [by topic](by-topic.md#shopping--clothes-phrases) · [13](lesson-13.md) · [15](lesson-15.md) · [26](lesson-26.md) |
-| Food / fruit / veg / dairy | ფორთოხალი ნიორი რძე ყველი ნაყინი კონა, ქაცვი, შიგთავსი, კენკრა | [by topic](by-topic.md#food--fruit--vegetables) · [1](lesson-01.md) · [3](lesson-03.md) · [6](lesson-06.md) · [14](lesson-14.md) · [15](lesson-15.md) · [19](lesson-19.md) · [24](lesson-24.md) · [26](lesson-26.md) |
+| Food / fruit / veg / dairy | ფორთოხალი ნიორი რძე ყველი ნაყინი კონა, ქაცვი, შიგთავსი, კენკრა, დესერტი, ტორტი, ნამცხვარი, ფუნთუშა, ღვეზელი, პიცა | [by topic](by-topic.md#food--fruit--vegetables) · [1](lesson-01.md) · [3](lesson-03.md) · [6](lesson-06.md) · [14](lesson-14.md) · [15](lesson-15.md) · [19](lesson-19.md) · [24](lesson-24.md) · [26](lesson-26.md) · [27](lesson-27.md) |
 | Dishes / tableware | ჭურჭელი თეფში ჭიქა კოვზი დანა ჩანგალი ქვაბი ტაფა | [by topic](by-topic.md#dishes--tableware) · [14](lesson-14.md) |
 | Kitchen | ღუმელი, გაზქურა, მიკროტალღური, ნიჟარა, ფქვილი, ჭურჭლის სარეცხი მანქანა | [by topic](by-topic.md#kitchen) · [19](lesson-19.md) |
 | Bathroom / hygiene | შამპუნი, საპონი, კბილის ჯაგრისი, სარკე, თმის საშრობი | [by topic](by-topic.md#bathroom--hygiene) · [19](lesson-19.md) |
 | Laundry | რეცხვა, სარეცხი მანქანა, რეცხვის ბალზამი | [by topic](by-topic.md#laundry) · [19](lesson-19.md) |
 | Places / work | კაფე კინო თეატრი ბაზარი სამსახური, ცენტრი, სავაჭრო ცენტრი, გაკვეთილი, ზღვა | [by topic](by-topic.md#places--work) · [2](lesson-02.md) · [17](lesson-17.md) · [23](lesson-23.md) · [26](lesson-26.md) |
-| Transport | მანქანა ავტობუსი მარშრუტკა ველოსიპედი, მეტრო | [by topic](by-topic.md#transport) · [1](lesson-01.md) · [2](lesson-02.md) · [8](lesson-08.md) · [18](lesson-18.md) |
+| Transport | მანქანა ავტობუსი მარშრუტკა ველოსიპედი, მეტრო, მატარებელი | [by topic](by-topic.md#transport) · [1](lesson-01.md) · [2](lesson-02.md) · [8](lesson-08.md) · [18](lesson-18.md) · [27](lesson-27.md) |
 | Home / objects | მაგიდა სკამი კარადა მაცივარი, ბინა | [by topic](by-topic.md#home--objects) · [1](lesson-01.md) · [10](lesson-10.md) · [13](lesson-13.md) · [21](lesson-21.md) |
 | Time of day | დილა საღამო შუა დღე ღამე, როდის, დრო, მალე, ხანი, ახლოს, შორს, ეხლა, ახლა, დილით, შუადღეს, საღამოს, ღამით, საათი | [by topic](by-topic.md#time-of-day) · [8](lesson-08.md) · [16](lesson-16.md) · [23](lesson-23.md) · [25](lesson-25.md) |
 | Days of the week | ორშაბათს, -მდე, დღეს ხვალ, ყოველ დღე | [by topic](by-topic.md#days-of-the-week--calendar) · [2](lesson-02.md) · [17](lesson-17.md) |
@@ -26,7 +26,7 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Weather / temperature | ამინდი, ცივა, თბილა, ცხელა, გრილა | [by topic](by-topic.md#weather--temperature) · [13](lesson-13.md) |
 | Weather with -თან | ძმასთან არის ცივა, დედასთან არის თბილა | [by topic](by-topic.md#weather--temperature) · [13](lesson-13.md) |
 | Colours | ფერი, ცისფერი, ვარდისფერი, ღია, მუქი | [by topic](by-topic.md#colours) · [3](lesson-03.md) · light/dark [23](lesson-23.md) |
-| Adjectives / adverbs | კარგი კარგად, დიდ სახლში, გრძელი, მზად, ღია, მუქი, დაკეტილი, დახურული, დროებით | [by topic](by-topic.md#adjectives--adverbs) · [3](lesson-03.md) · [11](lesson-11.md) · [16](lesson-16.md) · [23](lesson-23.md) · [24](lesson-24.md) |
+| Adjectives / adverbs | კარგი კარგად, დიდ სახლში, გრძელი, მზად, ღია, მუქი, დაკეტილი, დახურული, დროებით, ალუბლის | [by topic](by-topic.md#adjectives--adverbs) · [3](lesson-03.md) · [11](lesson-11.md) · [16](lesson-16.md) · [23](lesson-23.md) · [24](lesson-24.md) · [27](lesson-27.md) |
 | Numbers / ordinals | პირველი, მეორე … მეცხრამეტე, ორმოცდამეორე, ოცდამეათე, ათასი | [by topic](by-topic.md#numbers--ordinals) · [20](lesson-20.md) |
 | Pronouns | მე შენ ის ჩვენ თქვენ ისინი | [by topic](by-topic.md#pronouns--possessives) · [1](lesson-01.md) |
 | Possessives / whose | ჩემი შენი მისი ვისი | [by topic](by-topic.md#pronouns--possessives) · [3](lesson-03.md) · [13](lesson-13.md) · [15](lesson-15.md) |
@@ -38,7 +38,7 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Until | -ამდე, -მდე, სახლამდე, მანქანამდე, მეტრომდე | [2](lesson-02.md) · [18](lesson-18.md) · [by topic](by-topic.md#prepositions--postpositions) |
 | Near / with | -თან, -სთან, მანქანასთან, სახლთან, შენთან | [13](lesson-13.md) |
 | For | -თვის, დედასთვის, ჩემთვის | [12](lesson-12.md) |
-| Direction | ზემოთ ქვემოთ შიგნით გარეთ | [8](lesson-08.md) |
+| Direction | ზემოთ ქვემოთ შიგნით გარეთ, უკან | [8](lesson-08.md) · [27](lesson-27.md) |
 | Present to be | არის | [1](lesson-01.md) · [by topic verbs](by-topic.md#verbs-be--have--want--need--can) |
 | Past to be | ვიყავი იყავი იყო ვიყავით იყავით იყვნენ | [2](lesson-02.md) |
 | Future to be | ვიქნები იქნები იქნება | [4](lesson-04.md) |
@@ -139,3 +139,13 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Suited him | მას მოუხდა | [26](lesson-26.md) · [by topic](by-topic.md#shopping--clothes-phrases) |
 | Made of | ეს რისგან არის, რისაა | [26](lesson-26.md) · [by topic](by-topic.md#other-grammar--particles) |
 | From berries | ეს კენკრისგან არის, ეს კენკრისაა | [26](lesson-26.md) · [by topic](by-topic.md#other-grammar--particles) |
+| Train | მატარებელი | [27](lesson-27.md) · [by topic](by-topic.md#transport) |
+| Question particle | ხომ | [27](lesson-27.md) · [by topic](by-topic.md#other-grammar--particles) |
+| Back | უკან | [27](lesson-27.md) · [by topic](by-topic.md#prepositions--postpositions) |
+| Dessert | დესერტი | [27](lesson-27.md) · [by topic](by-topic.md#food--fruit--vegetables) |
+| Cake | ტორტი | [27](lesson-27.md) · [by topic](by-topic.md#food--fruit--vegetables) |
+| Pastry | ნამცხვარი | [27](lesson-27.md) · [by topic](by-topic.md#food--fruit--vegetables) |
+| Bun | ფუნთუშა | [27](lesson-27.md) · [by topic](by-topic.md#food--fruit--vegetables) |
+| Pie | ღვეზელი | [27](lesson-27.md) · [by topic](by-topic.md#food--fruit--vegetables) |
+| Cherry (adjective) | ალუბლის | [27](lesson-27.md) · [by topic](by-topic.md#adjectives--adverbs) |
+| Pizza | პიცა | [27](lesson-27.md) · [by topic](by-topic.md#food--fruit--vegetables) |
