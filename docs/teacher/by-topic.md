@@ -468,7 +468,7 @@ From [Lesson 8](lesson-08.md), plus **დღე** from [Lesson 2](lesson-02.md).
 
 ### Clock ([Lesson 25](lesson-25.md))
 
-Only the readings and endings the teacher wrote. No other hours.
+Only the readings and endings the teacher wrote. The teacher form **სამის ათი წუთი აკლია** stays as filed. Olga corrected the clock rule 2026-12-27: with **აკლია** the hour is dative; first-half readings stay genitive. Her six examples are listed after the teacher readings. No **რომ დააკლდება** forms are added.
 
 | Georgian | Teacher gloss | Lesson |
 | --- | --- | --- |
@@ -478,6 +478,20 @@ Only the readings and endings the teacher wrote. No other hours.
 | ორის ნახევარზე | В половине 2-ого | [25](lesson-25.md) |
 | ოთხის ათ წუთზე | В 03:10 | [25](lesson-25.md) |
 | ხუთის თხუთმეტი წუთი რომ დააკლდება | В 04:45 | [25](lesson-25.md) |
+
+Olga 2026-12-27. Keep her wording: С глаголом აკლია используется дательный падеж (მიცემითი).
+
+| Time | Georgian | Lesson |
+| --- | --- | --- |
+| 2:10 | სამის ათი წუთია | [25](lesson-25.md) |
+| 2:20 | სამის ოცი წუთია | [25](lesson-25.md) |
+| 2:30 | სამის ნახევარია | [25](lesson-25.md) |
+| 2:40 | სამს აკლია ოცი წუთი | [25](lesson-25.md) |
+| 2:50 | სამს აკლია ათი წუთი | [25](lesson-25.md) |
+| 2:55 | სამს აკლია ხუთი წუთი | [25](lesson-25.md) |
+
+| Georgian | Teacher gloss | Lesson |
+| --- | --- | --- |
 | **-ში** | Через (в часах) | [25](lesson-25.md) |
 | ორ საათში | Через два часа | [25](lesson-25.md) |
 | ერთ საათში | Через час | [25](lesson-25.md) |
@@ -1099,4 +1113,5 @@ Teacher forms kept as filed. These look off against usual Georgian; do not rewri
 - **შუადღეს** (L25) — «в обед (время суток)». Olga locked this 2026-12-21. **შუა დღეს** is not kept. L8 **შუა დღე** stays as filed.
 - **მასწავლებელი** (L25) — «учитель». Olga locked this 2026-12-21. **(მას)** is dropped.
 - **ოთხის ათ წუთზე** (L25) — teacher, «в 03:10». Olga locked this 2026-12-21. **ოთხის ათი წუთზე** does not replace it.
+- **სამის ათი წუთი აკლია** (L25) — teacher, «без 10 минут три». Stays as filed. Olga corrected the clock rule 2026-12-27: with **აკლია** the hour is dative (**სამს აკლია ოცი წუთი**); first-half readings stay genitive (**სამის ათი წუთია**). С глаголом აკლია используется дательный падеж (მიცემითი).
 - **ის სინჯავს** (L26) — teacher, «он / она примеряет». Usual try-on is **ირგებს** / **მოირგო**. L15 already kept **მოვსინჯო** for «примерить». Unlocked. Olga has not chosen yet. Do not replace the teacher form.

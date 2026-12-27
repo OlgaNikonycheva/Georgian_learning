@@ -128,7 +128,7 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Hour / minute / second | საათი, წუთი, წამი | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
 | Which | რომელი | [25](lesson-25.md) · [by topic](by-topic.md#other-grammar--particles) |
 | Which hour | რომელი საათია?, რომელი საათი არის?, პირველი საათია, ორი საათია | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
-| Clock readings | ორის ნახევარია, ორის ხუთი წუთია, სამის ათი წუთი აკლია, ორის ნახევარზე, ოთხის ათ წუთზე, ხუთის თხუთმეტი წუთი რომ დააკლდება | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
+| Clock readings | ორის ნახევარია, ორის ხუთი წუთია, სამის ათი წუთი აკლია, ორის ნახევარზე, ოთხის ათ წუთზე, ხუთის თხუთმეტი წუთი რომ დააკლდება, სამის ათი წუთია, სამის ოცი წუთია, სამის ნახევარია, სამს აკლია ოცი წუთი, სამს აკლია ათი წუთი, სამს აკლია ხუთი წუთი | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
 | In an hour | -ში, ორ საათში, ერთ საათში | [25](lesson-25.md) · [by topic](by-topic.md#prepositions--postpositions) |
 | At what hour | რომელ საათზე?, ორ საათზე | [25](lesson-25.md) · [by topic](by-topic.md#time-of-day) |
 | Not enough | მას აკლია, რომ დააკლდება | [25](lesson-25.md) · [by topic](by-topic.md#verbs-be--have--want--need--can) |
