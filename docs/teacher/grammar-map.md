@@ -11,7 +11,7 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Animals | ძაღლი კატა თხა ცხოველი | [by topic](by-topic.md#animals) · [7](lesson-07.md) |
 | Clothes / body | კაბა კურტუკი ხელი | [by topic](by-topic.md#clothes--body) · [9](lesson-09.md) |
 | Shopping / clothes phrases | მოვსინჯო, გიხდება, ფასდაკლება, ესეთი/ასეთი, სინჯავს, მოუხდა | [by topic](by-topic.md#shopping--clothes-phrases) · [13](lesson-13.md) · [15](lesson-15.md) · [26](lesson-26.md) |
-| Food / fruit / veg / dairy | ფორთოხალი ნიორი რძე ყველი ნაყინი კონა, ქაცვი, შიგთავსი, კენკრა, დესერტი, ტორტი, ნამცხვარი, ფუნთუშა, ღვეზელი, პიცა | [by topic](by-topic.md#food--fruit--vegetables) · [1](lesson-01.md) · [3](lesson-03.md) · [6](lesson-06.md) · [14](lesson-14.md) · [15](lesson-15.md) · [19](lesson-19.md) · [24](lesson-24.md) · [26](lesson-26.md) · [27](lesson-27.md) |
+| Food / fruit / veg / dairy | ფორთოხალი ნიორი რძე ყველი ნაყინი კონა, ქაცვი, შიგთავსი, კენკრა, დესერტი, ტორტი, ნაჭერი, ნამცხვარი, ფუნთუშა, ღვეზელი, პიცა | [by topic](by-topic.md#food--fruit--vegetables) · [1](lesson-01.md) · [3](lesson-03.md) · [6](lesson-06.md) · [14](lesson-14.md) · [15](lesson-15.md) · [19](lesson-19.md) · [24](lesson-24.md) · [26](lesson-26.md) · [27](lesson-27.md) |
 | Dishes / tableware | ჭურჭელი თეფში ჭიქა კოვზი დანა ჩანგალი ქვაბი ტაფა | [by topic](by-topic.md#dishes--tableware) · [14](lesson-14.md) |
 | Kitchen | ღუმელი, გაზქურა, მიკროტალღური, ნიჟარა, ფქვილი, ჭურჭლის სარეცხი მანქანა | [by topic](by-topic.md#kitchen) · [19](lesson-19.md) |
 | Bathroom / hygiene | შამპუნი, საპონი, კბილის ჯაგრისი, სარკე, თმის საშრობი | [by topic](by-topic.md#bathroom--hygiene) · [19](lesson-19.md) |
@@ -144,6 +144,7 @@ Quick index. Search this table, then open the [topic lists](by-topic.md) or the 
 | Back | უკან | [27](lesson-27.md) · [by topic](by-topic.md#prepositions--postpositions) |
 | Dessert | დესერტი | [27](lesson-27.md) · [by topic](by-topic.md#food--fruit--vegetables) |
 | Cake | ტორტი | [27](lesson-27.md) · [by topic](by-topic.md#food--fruit--vegetables) |
+| Piece of cake | ნაჭერი | [27](lesson-27.md) · [by topic](by-topic.md#food--fruit--vegetables) |
 | Pastry | ნამცხვარი | [27](lesson-27.md) · [by topic](by-topic.md#food--fruit--vegetables) |
 | Bun | ფუნთუშა | [27](lesson-27.md) · [by topic](by-topic.md#food--fruit--vegetables) |
 | Pie | ღვეზელი | [27](lesson-27.md) · [by topic](by-topic.md#food--fruit--vegetables) |

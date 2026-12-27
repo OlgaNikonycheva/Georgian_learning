@@ -290,6 +290,7 @@ Market pay phrases stay under [market / payment](#market--payment).
 | ქაცვი | sea buckthorn | [19](lesson-19.md) |
 | დესერტი | Десерт | [27](lesson-27.md) |
 | ტორტი | Торт | [27](lesson-27.md) |
+| ნაჭერი | Кусок торта | [27](lesson-27.md) |
 | ნამცხვარი | Пирожное | [27](lesson-27.md) |
 | ფუნთუშა | Булочка | [27](lesson-27.md) |
 | ღვეზელი | Пирожок/пирог | [27](lesson-27.md) |

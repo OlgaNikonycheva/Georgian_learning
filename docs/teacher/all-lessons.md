@@ -1,6 +1,6 @@
 # All teacher lessons (1–27)
 
-Dump of filed notes as of 2026-12-24. Source: Olga’s teacher. One file per lesson lives beside this dump. Topic regroup: [by topic](by-topic.md).
+Dump of filed notes as of 2026-12-27. Source: Olga’s teacher. One file per lesson lives beside this dump. Topic regroup: [by topic](by-topic.md).
 
 Topic index: [grammar map](grammar-map.md).
 
@@ -1774,7 +1774,7 @@ Teacher form kept. Olga has not chosen yet.
 
 Source: Olga’s teacher. Filed 2026-12-24. Stored as sent.
 
-Teacher listed train, the question particle «ли», back, dessert, cake, pastry, bun, pie, cherry as «вишневый», and pizza. Stored as sent. **მეტრო** is [Lesson 18](lesson-18.md). **ალუბლის** is the genitive used as «вишневый». The noun is not filed. No other forms are filled in.
+Teacher listed train, the question particle «ли», back, dessert, cake, pastry, bun, pie, cherry as «вишневый», and pizza. Olga sent **ნაჭერი** on 2026-12-27. Stored as sent. **მეტრო** is [Lesson 18](lesson-18.md). **ალუბლის** is the genitive used as «вишневый». The noun is not filed. No other forms are filled in.
 
 ## Vocabulary
 
@@ -1785,6 +1785,7 @@ Teacher listed train, the question particle «ли», back, dessert, cake, pastr
 | უკან | Назад |
 | დესერტი | Десерт |
 | ტორტი | Торт |
+| ნაჭერი | Кусок торта |
 | ნამცხვარი | Пирожное |
 | ფუნთუშა | Булочка |
 | ღვეზელი | Пирожок/пирог |
